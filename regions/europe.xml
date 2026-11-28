@@ -6,8 +6,15 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/regions/europe.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Europe. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Sat, 28 Nov 2026 09:10:10 +0000</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 21:12:08 +0000</lastBuildDate>
 <language>en</language>
+<item>
+<title>Uzbekistan opens UN International Year of Sustainable Tourism - UzDaily.uz</title>
+<link>https://www.uzdaily.uz/en/uzbekistan-opens-un-international-year-of-sustainable-tourism/</link>
+<guid isPermaLink="false">https://www.uzdaily.uz/en/uzbekistan-opens-un-international-year-of-sustainable-tourism/</guid>
+<pubDate>Sat, 28 Nov 2026 16:41:20 +0000</pubDate>
+<description>Tashkent hosted the opening ceremony for the 2027 UN International Year of Sustainable and Resilient Tourism, launched at Uzbekistan's initiative.</description>
+</item>
 <item>
 <title>Uzbekistan declares 2027 the Year of Sustainable Tourism</title>
 <link>https://operativmm.az/en/post/uzbekistan-declares-2027-the-year-of-sustainable-tourism/89115</link>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.giz.de/en/regions/africa/sadc-botswana/news/regenerative-tourism-investing-nature-and-local-economies-across-kaza</guid>
 <pubDate>Fri, 25 Sep 2026 01:19:47 +0000</pubDate>
 <description>With support from Germany and the European Union, a new initiative in the Kavango Zambezi Trans Frontier Conservation Area is helping turn nature- ...</description>
-</item>
-<item>
-<title>'We don't want any more tourists!' Thousands march through Spain's holiday hotspots ... - Daily Mail</title>
-<link>https://www.dailymail.com/travel/article-16147561/Spain-holiday-overtourism-protests-Mallorca.html</link>
-<guid isPermaLink="false">https://www.dailymail.com/travel/article-16147561/Spain-holiday-overtourism-protests-Mallorca.html</guid>
-<pubDate>Mon, 21 Sep 2026 12:00:08 +0000</pubDate>
-<description>They raised concerns that the proposals would bring in more tourists to areas that are already battling overtourism. There were reportedly no ...</description>
 </item>
 </channel>
 </rss>

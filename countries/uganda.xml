@@ -6,8 +6,15 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/uganda.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Uganda. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Sat, 28 Nov 2026 09:10:10 +0000</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 21:12:08 +0000</lastBuildDate>
 <language>en</language>
+<item>
+<title>Can local wildlife sector pull off a balancing act? - Daily Monitor</title>
+<link>https://www.monitor.co.ug/uganda/lifestyle/travel/can-local-wildlife-sector-pull-off-a-balancing-act--5687536</link>
+<guid isPermaLink="false">https://www.monitor.co.ug/uganda/lifestyle/travel/can-local-wildlife-sector-pull-off-a-balancing-act--5687536</guid>
+<pubDate>Sat, 28 Nov 2026 15:09:56 +0000</pubDate>
+<description>Uganda's wildlife conservation sector faces a difficult balancing act: protecting wildlife, sustaining tourism revenue and convincing communities ...</description>
+</item>
 <item>
 <title>Uganda Wildlife Authority moves to ban single-use plastics in parks - ATTA</title>
 <link>https://atta.travel/resource/uganda-wildlife-authority-moves-to-ban-single-use-plastics-in-parks.html</link>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.unesco.org/en/articles/unesco-brings-together-national-experts-support-sustainable-development-tourism-across-uganda</guid>
 <pubDate>Fri, 06 Nov 2026 15:36:58 +0000</pubDate>
 <description>UNESCO has launched three Working Groups across Uganda, bringing together experts in culture, nature and communities to shape sustainable tourism.</description>
-</item>
-<item>
-<title>Tourism meets conservation as Sheraton Kampala joins CTPH to protect endangered ...</title>
-<link>https://www.monitor.co.ug/uganda/lifestyle/travel/tourism-meets-conservation-as-sheraton-kampala-joins-ctph-to-protect-endangered-mountain-gorillas-5644148</link>
-<guid isPermaLink="false">https://www.monitor.co.ug/uganda/lifestyle/travel/tourism-meets-conservation-as-sheraton-kampala-joins-ctph-to-protect-endangered-mountain-gorillas-5644148</guid>
-<pubDate>Sat, 24 Oct 2026 23:11:53 +0000</pubDate>
-<description>In a bid to boost wildlife conservation and support local communities surrounding Uganda's national parks, Conservation Through Public Health (CTPH) ...</description>
 </item>
 </channel>
 </rss>
