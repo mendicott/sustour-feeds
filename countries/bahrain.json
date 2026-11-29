@@ -7,6 +7,13 @@
   "language": "en",
   "items": [
     {
+      "id": "https://www.newsofbahrain.com/en/article/spanish-islands-to-cap-vehicle-numbers-from-2027",
+      "url": "https://www.newsofbahrain.com/en/article/spanish-islands-to-cap-vehicle-numbers-from-2027",
+      "title": "Spanish Islands to Cap Vehicle Numbers From 2027 - News of Bahrain",
+      "content_text": "Spain's popular Balearic Islands are preparing for a major change in how visitors travel ... tourism and reduce pressure on the islands' road networks.",
+      "date_published": "2026-11-29T13:22:20+00:00"
+    },
+    {
       "id": "https://menafn.com/1111805693/Tajikistan-Launches-International-Dialogue-on-Sustainable-Tourism-and-Heritage-Preservation",
       "url": "https://menafn.com/1111805693/Tajikistan-Launches-International-Dialogue-on-Sustainable-Tourism-and-Heritage-Preservation",
       "title": "Tajikistan Launches International Dialogue on Sustainable Tourism and Heritage Preservation",
@@ -68,13 +75,6 @@
       "title": "Saudi Arabia Surpasses Oman, UAE, Qatar, Bahrain, Jordan and Others in Ecotourism ...",
       "content_text": "Desert Tourism. Eco Retreats, Sustainable Hospitality. Qatar Uses Mangroves, Desert Landscapes and Biosphere Reserves to Grow Sustainable Tourism.",
       "date_published": "2026-06-06T11:38:08+00:00"
-    },
-    {
-      "id": "https://www.newsofbahrain.com/en/article/perus-amazon-named-among-worlds-top-destinations-for-2027",
-      "url": "https://www.newsofbahrain.com/en/article/perus-amazon-named-among-worlds-top-destinations-for-2027",
-      "title": "Peru's Amazon named among world's top destinations for 2027 - News of Bahrain",
-      "content_text": "The recognition comes at a time when the region is attracting renewed interest in nature-focused travel, with new conservation initiatives and tourism ...",
-      "date_published": "2026-11-22T12:16:34+00:00"
     }
   ]
 }

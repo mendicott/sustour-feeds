@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/spain.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Spain. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Sun, 29 Nov 2026 09:07:42 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 21:12:47 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>'We don't want any more tourists!' Thousands march through Spain's holiday hotspots ... - Daily Mail</title>
@@ -28,6 +28,13 @@
 <guid isPermaLink="false">https://www.travelandtourworld.com/news/article/ux7f5fthw6bb/</guid>
 <pubDate>Thu, 23 Jul 2026 04:57:39 +0000</pubDate>
 <description>The regenerative travel revolution is moving beyond traditional tourism and creating a new era where journeys deliver lasting benefits. Spain, ...</description>
+</item>
+<item>
+<title>Spanish Islands to Cap Vehicle Numbers From 2027 - News of Bahrain</title>
+<link>https://www.newsofbahrain.com/en/article/spanish-islands-to-cap-vehicle-numbers-from-2027</link>
+<guid isPermaLink="false">https://www.newsofbahrain.com/en/article/spanish-islands-to-cap-vehicle-numbers-from-2027</guid>
+<pubDate>Sun, 29 Nov 2026 13:22:20 +0000</pubDate>
+<description>Spain's popular Balearic Islands are preparing for a major change in how visitors travel ... tourism and reduce pressure on the islands' road networks.</description>
 </item>
 <item>
 <title>Overtourism now squeezes business travellers too - Moneyweb</title>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.initaly.it/en/articolo/a-milano-il-confronto-tra-italia-e-spagna-sul-turismo-sostenibile-44289</guid>
 <pubDate>Mon, 23 Nov 2026 23:33:52 +0000</pubDate>
 <description>Italian and Spanish institutions, analysts and tourism professionals discussed ways to rethink hospitality and distribute visitor flows more evenly.</description>
-</item>
-<item>
-<title>Spain, Italy, Greece and Portugal share opportunities to improve tourism sustainability</title>
-<link>https://www.traveldailynews.com/statistics-trends/tourism-sustainability-southern-europe/</link>
-<guid isPermaLink="false">https://www.traveldailynews.com/statistics-trends/tourism-sustainability-southern-europe/</guid>
-<pubDate>Mon, 23 Nov 2026 06:27:31 +0000</pubDate>
-<description>These include visitor spending, carbon footprint, lodging density, traveller perception and destination imbalances. All four countries achieve similar ...</description>
 </item>
 </channel>
 </rss>
