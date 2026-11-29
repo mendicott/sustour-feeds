@@ -6,8 +6,15 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/kuwait.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Kuwait. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Sat, 28 Nov 2026 21:12:08 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 09:07:42 +0000</lastBuildDate>
 <language>en</language>
+<item>
+<title>Kuwait calls for closer regional cooperation on sustainable tourism</title>
+<link>https://kuwaittimes.com/article/54545/kuwait/kuwait-calls-for-closer-regional-cooperation-on-sustainable-tourism/</link>
+<guid isPermaLink="false">https://kuwaittimes.com/article/54545/kuwait/kuwait-calls-for-closer-regional-cooperation-on-sustainable-tourism/</guid>
+<pubDate>Sat, 28 Nov 2026 18:10:27 +0000</pubDate>
+<description>KUWAIT: The 2027 International Year of Sustainable and Resilient Tourism offers countries in the region an opportunity to share expertise and ...</description>
+</item>
 <item>
 <title>Kuwait ecotourism ... natural treasures open up sustainable development vistas | Arab Times</title>
 <link>https://www.pressreader.com/kuwait/arab-times/20260929/281719801511493</link>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://kuwaittimes.com/article/47437/health/japan-coral-protectors-race-to-save-reefs-from-heat-bomb/</guid>
 <pubDate>Sat, 01 Aug 2026 22:31:56 +0000</pubDate>
 <description>... climate change is happening, and we need to stop it immediately". He suggests they potentially downsize tourism or urbanization to protect coral ...</description>
-</item>
-<item>
-<title>'Not a museum': Slovak UNESCO village strains under tourism | Kuwait Times Newspaper</title>
-<link>https://kuwaittimes.com/article/46183/lifestyle/art-fashion/not-a-museum-slovak-unesco-village-strains-under-tourism/</link>
-<guid isPermaLink="false">https://kuwaittimes.com/article/46183/lifestyle/art-fashion/not-a-museum-slovak-unesco-village-strains-under-tourism/</guid>
-<pubDate>Wed, 08 Jul 2026 21:40:25 +0000</pubDate>
-<description>Private property. No entry", "No photography" read the signs on a gate set up in front of a traditional log house in Vlkolinec, a UNESCO-listed ...</description>
 </item>
 </channel>
 </rss>
