@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/finland.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Finland. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Mon, 30 Nov 2026 09:10:39 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 21:15:55 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>Helsinki tops GDS-Index for third year amid record scores across the board - micebook.</title>
@@ -21,6 +21,13 @@
 <guid isPermaLink="false">https://www.hel.fi/en/business-and-work/helsinki-friend</guid>
 <pubDate>Tue, 15 Sep 2026 19:25:07 +0000</pubDate>
 <description>It falls under the concept of regenerative tourism: the kind of tourism that strengthens communities, fosters cross-cultural understanding and has a ...</description>
+</item>
+<item>
+<title>Turespaña culmina in Europa its cycle Spain Talks about sustainable tourism - Demócrata</title>
+<link>https://www.democrata.es/en/economy/turespana-culmina-in-europa-its-cycle-spain-talks-about-sustainable-tourism/</link>
+<guid isPermaLink="false">https://www.democrata.es/en/economy/turespana-culmina-in-europa-its-cycle-spain-talks-about-sustainable-tourism/</guid>
+<pubDate>Mon, 30 Nov 2026 15:37:47 +0000</pubDate>
+<description>Turespaña culminates in Berlin, Helsinki, Milan and Paris the Spain Talks cycle, with awards and initiatives to promote a more sustainable ...</description>
 </item>
 <item>
 <title>Yukon tourism group joins Care for the Arctic push for responsible travel</title>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.travelandtourworld.com/news/article/1f1b7uak6x27/</guid>
 <pubDate>Tue, 06 Oct 2026 00:10:11 +0000</pubDate>
 <description>Climate change policies, eco-hotels, efficient transportation and destination management have seen Helsinki emerge as the leader in the sustainability ...</description>
-</item>
-<item>
-<title>Finland Beats Sweden and Other Leading Countries as Helsinki Sets the Pace for ...</title>
-<link>https://www.travelandtourworld.com/news/article/a3fbvnqsjgon/</link>
-<guid isPermaLink="false">https://www.travelandtourworld.com/news/article/a3fbvnqsjgon/</guid>
-<pubDate>Mon, 05 Oct 2026 15:36:43 +0000</pubDate>
-<description>Finland leads Sweden, Denmark, UK, Australia, Canada and Iceland as Helsinki tops sustainable tourism in 2026 with greener travel and city ...</description>
 </item>
 </channel>
 </rss>

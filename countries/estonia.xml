@@ -6,8 +6,15 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/estonia.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Estonia. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Mon, 30 Nov 2026 09:10:39 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 21:15:55 +0000</lastBuildDate>
 <language>en</language>
+<item>
+<title>Riquewihr Hosts 450,000 Tourists for 999 Residents at Christmas Market - Inkorr.com</title>
+<link>https://inkorr.com/en/amp/rikevir-francia-rizdvanij-armarok-prijmae-450-tisac-turistiv-na-999-ziteliv-mista-356974</link>
+<guid isPermaLink="false">https://inkorr.com/en/amp/rikevir-francia-rizdvanij-armarok-prijmae-450-tisac-turistiv-na-999-ziteliv-mista-356974</guid>
+<pubDate>Mon, 30 Nov 2026 16:30:34 +0000</pubDate>
+<description>Lonely Planet has previously featured a list of Europe's top 15 Christmas markets, including cities like Vienna, Dresden, Tallinn, and Colmar.</description>
+</item>
 <item>
 <title>Spain and Similar European Nations Focus More on Tourism Skills and Reduce Overcrowding</title>
 <link>https://www.travelandtourworld.com/news/article/spain-and-similar-european-nations-focus-more-on-tourism-skills-and-reduce-overcrowding/</link>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.travelandtourworld.com/news/article/o63zuicyve3r/</guid>
 <pubDate>Mon, 19 Oct 2026 12:53:34 +0000</pubDate>
 <description>Explore how Denmark, Estonia &amp; Finland adapt to changing tourist trends, border shifts &amp; coolcationing with high-yield, sustainable tourism ...</description>
-</item>
-<item>
-<title>Estonia Is Buzzing as Mushroom Tourism Gains Prominence in Těramaa Village and ...</title>
-<link>https://www.travelandtourworld.com/news/article/sr52lvzoe50s/</link>
-<guid isPermaLink="false">https://www.travelandtourworld.com/news/article/sr52lvzoe50s/</guid>
-<pubDate>Sun, 06 Sep 2026 18:52:57 +0000</pubDate>
-<description>Mushroom tourism in Estonia combines wild food experiences, village tourism, eco-travel, hiking and cultural traditions. Autumn remains the key season ...</description>
 </item>
 </channel>
 </rss>
