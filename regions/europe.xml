@@ -6,8 +6,15 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/regions/europe.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Europe. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Sun, 29 Nov 2026 21:12:47 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 09:10:39 +0000</lastBuildDate>
 <language>en</language>
+<item>
+<title>Uzbekistan and UN tourism launch the Year of Sustainable Tourism - TravelMole</title>
+<link>https://travelmole.com/news/un-tourism-and-uzbekistan-launch-international-year-of-sustainable-and-resilient-tourism</link>
+<guid isPermaLink="false">https://travelmole.com/news/un-tourism-and-uzbekistan-launch-international-year-of-sustainable-and-resilient-tourism</guid>
+<pubDate>Mon, 30 Nov 2026 00:54:09 +0000</pubDate>
+<description>... tourism and the distribution of economic benefits across the country's regions. Its Travel Across Uzbekistan! program is designed to encourage ...</description>
+</item>
 <item>
 <title>Uzbekistan opens UN International Year of Sustainable Tourism - UzDaily.uz</title>
 <link>https://www.uzdaily.uz/en/uzbekistan-opens-un-international-year-of-sustainable-tourism/</link>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://micebook.com/blog/2026/09/25/helsinki-tops-gds-index-for-third-year-amid-record-scores-across-the-board/</guid>
 <pubDate>Fri, 25 Sep 2026 12:18:56 +0000</pubDate>
 <description>By influencing the interconnected systems behind tourism and events, destinations can accelerate the shift from sustainability to regeneration ...</description>
-</item>
-<item>
-<title>Regenerative Tourism: Investing in Nature and Local Economies across KAZA | GIZ</title>
-<link>https://www.giz.de/en/regions/africa/sadc-botswana/news/regenerative-tourism-investing-nature-and-local-economies-across-kaza</link>
-<guid isPermaLink="false">https://www.giz.de/en/regions/africa/sadc-botswana/news/regenerative-tourism-investing-nature-and-local-economies-across-kaza</guid>
-<pubDate>Fri, 25 Sep 2026 01:19:47 +0000</pubDate>
-<description>With support from Germany and the European Union, a new initiative in the Kavango Zambezi Trans Frontier Conservation Area is helping turn nature- ...</description>
 </item>
 </channel>
 </rss>
