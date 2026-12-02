@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/colombia.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Colombia. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Wed, 02 Dec 2026 09:12:03 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 21:16:22 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>Where biodiversity becomes business: community nature tourism in Colombia's Sierra ...</title>
@@ -58,6 +58,13 @@
 <description>Birdwatching tourism is transforming the biodiversity of the Magdalena River into economic opportunities for local communities.</description>
 </item>
 <item>
+<title>In Colombia's Guaviare, ecotourism offers a new path beyond coca and conflict - Mongabay</title>
+<link>https://news.mongabay.com/2026/12/in-colombias-guaviare-ecotourism-offers-a-new-path-beyond-coca-and-conflict/</link>
+<guid isPermaLink="false">https://news.mongabay.com/2026/12/in-colombias-guaviare-ecotourism-offers-a-new-path-beyond-coca-and-conflict/</guid>
+<pubDate>Wed, 02 Dec 2026 15:47:05 +0000</pubDate>
+<description>... sustainable tourism and cattle and small-scale agriculture. The coca boom brought deforestation, wildfires and hunting to the area, which became ...</description>
+</item>
+<item>
 <title>Cambodia community tourism: How restaurants and village tours support livelihoods</title>
 <link>https://www.nzherald.co.nz/travel/cambodia-community-tourism-how-restaurants-and-village-tours-support-livelihoods/LYL3HCSEGNBQDCKKB2AWRKUUUM/</link>
 <guid isPermaLink="false">https://www.nzherald.co.nz/travel/cambodia-community-tourism-how-restaurants-and-village-tours-support-livelihoods/LYL3HCSEGNBQDCKKB2AWRKUUUM/</guid>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.travelandtourworld.com/news/article/5u5gjf3x5vuj/</guid>
 <pubDate>Mon, 12 Oct 2026 06:53:43 +0000</pubDate>
 <description>Colombia is increasingly prioritising sustainable tourism investment, regional development and monitoring of the growth of its visitor economy as ...</description>
-</item>
-<item>
-<title>Indigenous community trades shark-fishing for conservation in Colombia: 'From hunter to protector'</title>
-<link>https://www.goodgoodgood.co/articles/indigenous-fishers-shark-hunting-conservation</link>
-<guid isPermaLink="false">https://www.goodgoodgood.co/articles/indigenous-fishers-shark-hunting-conservation</guid>
-<pubDate>Sun, 13 Sep 2026 20:06:16 +0000</pubDate>
-<description>With sustainable tourism touted as a potential economic alternative to shark fishing, some fishers argue that compensation will need to be offered ...</description>
 </item>
 </channel>
 </rss>

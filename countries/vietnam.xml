@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/vietnam.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Vietnam. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Wed, 02 Dec 2026 09:12:03 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 21:16:22 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>Da Nang approves the plan for developing ecotourism in Cu Lao Cham until 2030.</title>
@@ -58,6 +58,13 @@
 <description>Heritage conservation. Sustainable destination management. India's ... Tags: circular tourism, green tourism, Regenerative tourism, sustainable travel, ...</description>
 </item>
 <item>
+<title>Hoanh Mo develops community tourism based on its agricultural advantages. - Vietnam.vn</title>
+<link>https://www.vietnam.vn/en/hoanh-mo-phat-trien-du-lich-cong-dong-tu-loi-the-nong-nghiep</link>
+<guid isPermaLink="false">https://www.vietnam.vn/en/hoanh-mo-phat-trien-du-lich-cong-dong-tu-loi-the-nong-nghiep</guid>
+<pubDate>Wed, 02 Dec 2026 12:52:50 +0000</pubDate>
+<description>... community tourism in the locality, increasing economic value while preserving cultural identity ... It is evident that community-based tourism in Hoanh ...</description>
+</item>
+<item>
 <title>Ninh Binh promotes a plastic-free tourism model. - Vietnam.vn</title>
 <link>https://www.vietnam.vn/en/ninh-binh-lan-toa-mo-hinh-du-lich-khong-rac-thai-nhua</link>
 <guid isPermaLink="false">https://www.vietnam.vn/en/ninh-binh-lan-toa-mo-hinh-du-lich-khong-rac-thai-nhua</guid>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.vietnam.vn/en/tong-giam-doc-unesco-ninh-binh-bien-di-san-thanh-dong-luc-phat-trien-xanh</guid>
 <pubDate>Tue, 01 Dec 2026 15:04:43 +0000</pubDate>
 <description>... heritage management capacity, biodiversity conservation, and sustainable tourism development. ... Travel · Happy Vietnam · Enterprise · Product ...</description>
-</item>
-<item>
-<title>Awakening Heritage: From Cultural Sources to Driving Forces for Development - Vietnam.vn</title>
-<link>https://www.vietnam.vn/en/danh-thuc-di-san-tu-mach-nguon-van-hoa-den-dong-luc-phat-trien</link>
-<guid isPermaLink="false">https://www.vietnam.vn/en/danh-thuc-di-san-tu-mach-nguon-van-hoa-den-dong-luc-phat-trien</guid>
-<pubDate>Tue, 01 Dec 2026 00:59:56 +0000</pubDate>
-<description>Heritage tourism should not be swept up in a race for purely high numbers of tourists, but should steadfastly focus on responsible tourism and ...</description>
 </item>
 </channel>
 </rss>
