@@ -6,8 +6,15 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/kenya.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Kenya. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Thu, 03 Dec 2026 09:09:26 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 21:14:29 +0000</lastBuildDate>
 <language>en</language>
+<item>
+<title>Kenya launches 10-year plan to restore Ndaragwa Forest and drive sustainable tourism</title>
+<link>https://capitalfm.africa/kenya-launches-10-year-plan-to-restore-ndaragwa-forest-and-drive-sustainable-tourism/</link>
+<guid isPermaLink="false">https://capitalfm.africa/kenya-launches-10-year-plan-to-restore-ndaragwa-forest-and-drive-sustainable-tourism/</guid>
+<pubDate>Thu, 03 Dec 2026 16:57:22 +0000</pubDate>
+<description>The Masterplan weaves forest restoration, wildlife conservation, sustainable tourism and community empowerment into one long-term programme, ...</description>
+</item>
 <item>
 <title>Jenu Kurubas from Karnataka take conservation fight to global forum in Kenya - The Hindu</title>
 <link>https://www.thehindu.com/news/national/karnataka/jenu-kurubas-from-karnataka-take-conservation-fight-to-global-forum-in-kenya/article71508619.ece</link>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://tanzaniatimes.net/kenya-launches-a-usd-160-million-community-conservation-and-climate-resilience-initiative/</guid>
 <pubDate>Wed, 21 Oct 2026 16:08:43 +0000</pubDate>
 <description>... natural heritage while supporting community livelihoods, water security ... tourism sector. Launched by the Cabinet Secretary for Tourism and ...</description>
-</item>
-<item>
-<title>KAZA tourism project to boost 50 local businesses</title>
-<link>https://www.tourismupdate.com/article/kaza-tourism-project-to-boost-50-local-businesses</link>
-<guid isPermaLink="false">https://www.tourismupdate.com/article/kaza-tourism-project-to-boost-50-local-businesses</guid>
-<pubDate>Thu, 08 Oct 2026 19:31:20 +0000</pubDate>
-<description>The long-term success of tourism in the region depends on healthy ecosystems, biodiversity and landscapes. ... No travel restrictions after Kenya Ebola ...</description>
 </item>
 </channel>
 </rss>

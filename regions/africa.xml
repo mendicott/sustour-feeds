@@ -6,8 +6,15 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/regions/africa.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Africa. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Thu, 03 Dec 2026 09:09:26 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 21:14:29 +0000</lastBuildDate>
 <language>en</language>
+<item>
+<title>Kenya launches 10-year plan to restore Ndaragwa Forest and drive sustainable tourism</title>
+<link>https://capitalfm.africa/kenya-launches-10-year-plan-to-restore-ndaragwa-forest-and-drive-sustainable-tourism/</link>
+<guid isPermaLink="false">https://capitalfm.africa/kenya-launches-10-year-plan-to-restore-ndaragwa-forest-and-drive-sustainable-tourism/</guid>
+<pubDate>Thu, 03 Dec 2026 16:57:22 +0000</pubDate>
+<description>The Masterplan weaves forest restoration, wildlife conservation, sustainable tourism and community empowerment into one long-term programme, ...</description>
+</item>
 <item>
 <title>Community-Based Tourism: Shaping Sustainable Futures in Maine and Morocco</title>
 <link>https://dailybulldog.com/event/community-based-tourism-shaping-sustainable-futures-in-maine-and-morocco/</link>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.travelandtourworld.com/news/article/gq2ioe34j7jn/</guid>
 <pubDate>Fri, 25 Sep 2026 07:57:52 +0000</pubDate>
 <description>Ethiopia is strengthening community-based conservation and sustainable tourism as new wildlife and landscape initiatives expand across the ...</description>
-</item>
-<item>
-<title>South Africa Launches Piketberg Eco Tourism Route - Travel And Tour World</title>
-<link>https://www.travelandtourworld.com/news/article/n1m2evu0ssu4/</link>
-<guid isPermaLink="false">https://www.travelandtourworld.com/news/article/n1m2evu0ssu4/</guid>
-<pubDate>Fri, 18 Sep 2026 07:25:59 +0000</pubDate>
-<description>South Africa's Western Cape expands regenerative tourism around Piketberg with eco-cabins, fynbos landscapes, farming stays and nature-based ...</description>
 </item>
 </channel>
 </rss>

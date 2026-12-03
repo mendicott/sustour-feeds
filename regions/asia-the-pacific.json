@@ -7,6 +7,13 @@
   "language": "en",
   "items": [
     {
+      "id": "https://www.youtube.com/watch?v=gInDkLBQ0B4",
+      "url": "https://www.youtube.com/watch?v=gInDkLBQ0B4",
+      "title": "'We Are 100% Driven by Sunlight' - Red Sea Global on Saudi Arabia's Regenerative Tourism Model",
+      "content_text": "... carbon capture. He also discusses the importance of carbon markets in achieving Saudi Arabia's net-zero targets and the Kingdom's potential to ...",
+      "date_published": "2026-12-03T18:37:56+00:00"
+    },
+    {
       "id": "https://uk.style.yahoo.com/popular-tourist-destinations-battling-overtourism-104239096.html",
       "url": "https://uk.style.yahoo.com/popular-tourist-destinations-battling-overtourism-104239096.html",
       "title": "These popular tourist destinations are battling overtourism – here's where to go instead",
@@ -68,13 +75,6 @@
       "title": "The Thai beach ruined by tourist crowds that's coming back to life - i Newspaper",
       "content_text": "Overtourism wrecked Thailand's best-known beach, but it closed for four years and conservation efforts have brought it, and the surrounding ...",
       "date_published": "2026-10-15T05:27:35+00:00"
-    },
-    {
-      "id": "https://phys.org/news/2026-10-shark-ecotourism-term.html",
-      "url": "https://phys.org/news/2026-10-shark-ecotourism-term.html",
-      "title": "How shark ecotourism sparks long-term conservation - Phys.org",
-      "content_text": "Cutting-edge tracking technology proves Australian whale shark tourism ... Egypt's Fayoum mummy portraits to travel abroad for first time after ...",
-      "date_published": "2026-10-14T14:28:24+00:00"
     }
   ]
 }
