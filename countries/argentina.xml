@@ -6,8 +6,15 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/argentina.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Argentina. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Wed, 02 Dec 2026 21:16:22 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 09:09:26 +0000</lastBuildDate>
 <language>en</language>
+<item>
+<title>Sustainable Transport and Tourism: Reducing Poverty in Argentina - The Borgen Project</title>
+<link>https://borgenproject.org/transport-and-tourism/</link>
+<guid isPermaLink="false">https://borgenproject.org/transport-and-tourism/</guid>
+<pubDate>Wed, 02 Dec 2026 22:31:48 +0000</pubDate>
+<description>Cusco, in the neighboring Peru, exemplifies the potential for tourism ... It is an example of how expanding sustainable travel and tourism ...</description>
+</item>
 <item>
 <title>Prensa Latina launches sustainable tourism magazine, eyes deeper ties with Vietnam</title>
 <link>https://vietnam.vnanet.vn/english/tin-tuc/prensa-latina-launches-sustainable-tourism-magazine-eyes-deeper-ties-with-vietnam-469827.html</link>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://esgnews.com/verra-certifies-first-government-led-jurisdictional-forest-carbon-program-in-argentina/</guid>
 <pubDate>Thu, 04 Jun 2026 00:54:10 +0000</pubDate>
 <description>Verra has approved its first government-led provincial forest carbon program under the VCS Jurisdictional and Nested REDD+ Framework.</description>
-</item>
-<item>
-<title>Mount Fitz Roy joins heritage list on 6 November - ad-hoc-news.de</title>
-<link>https://www.ad-hoc-news.de/unterhaltung/reisen/mount-fitz-roy-joins-heritage-list-on-6-november/70510727</link>
-<guid isPermaLink="false">https://www.ad-hoc-news.de/unterhaltung/reisen/mount-fitz-roy-joins-heritage-list-on-6-november/70510727</guid>
-<pubDate>Sat, 14 Nov 2026 12:10:36 +0000</pubDate>
-<description>Mount Fitz Roy, Chaltén, El Chaltén, Argentina, IUGS Geological Heritage Sites, travel, tourism, mountain landmark, geology, natural heritage, ...</description>
 </item>
 </channel>
 </rss>

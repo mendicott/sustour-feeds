@@ -7,6 +7,13 @@
   "language": "en",
   "items": [
     {
+      "id": "https://borgenproject.org/transport-and-tourism/",
+      "url": "https://borgenproject.org/transport-and-tourism/",
+      "title": "Sustainable Transport and Tourism: Reducing Poverty in Argentina - The Borgen Project",
+      "content_text": "Cusco, in the neighboring Peru, exemplifies the potential for tourism ... It is an example of how expanding sustainable travel and tourism ...",
+      "date_published": "2026-12-02T22:31:48+00:00"
+    },
+    {
       "id": "https://vietnam.vnanet.vn/english/tin-tuc/prensa-latina-launches-sustainable-tourism-magazine-eyes-deeper-ties-with-vietnam-469827.html",
       "url": "https://vietnam.vnanet.vn/english/tin-tuc/prensa-latina-launches-sustainable-tourism-magazine-eyes-deeper-ties-with-vietnam-469827.html",
       "title": "Prensa Latina launches sustainable tourism magazine, eyes deeper ties with Vietnam",
@@ -68,13 +75,6 @@
       "title": "Verra Certifies First Government-Led Jurisdictional Forest Carbon Program In Argentina",
       "content_text": "Verra has approved its first government-led provincial forest carbon program under the VCS Jurisdictional and Nested REDD+ Framework.",
       "date_published": "2026-06-04T00:54:10+00:00"
-    },
-    {
-      "id": "https://www.ad-hoc-news.de/unterhaltung/reisen/mount-fitz-roy-joins-heritage-list-on-6-november/70510727",
-      "url": "https://www.ad-hoc-news.de/unterhaltung/reisen/mount-fitz-roy-joins-heritage-list-on-6-november/70510727",
-      "title": "Mount Fitz Roy joins heritage list on 6 November - ad-hoc-news.de",
-      "content_text": "Mount Fitz Roy, Chaltén, El Chaltén, Argentina, IUGS Geological Heritage Sites, travel, tourism, mountain landmark, geology, natural heritage, ...",
-      "date_published": "2026-11-14T12:10:36+00:00"
     }
   ]
 }
