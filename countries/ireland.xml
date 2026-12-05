@@ -6,8 +6,15 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/ireland.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Ireland. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Fri, 04 Dec 2026 21:12:06 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 09:07:44 +0000</lastBuildDate>
 <language>en</language>
+<item>
+<title>Lockbox tourism and Dingle's housing crisis: 'I can name 10 people working here and couch surfing'</title>
+<link>https://www.irishtimes.com/life-style/people/2026/12/05/lockbox-tourism-and-dingles-housing-crisis-i-can-name-10-people-working-here-and-couch-surfing/</link>
+<guid isPermaLink="false">https://www.irishtimes.com/life-style/people/2026/12/05/lockbox-tourism-and-dingles-housing-crisis-i-can-name-10-people-working-here-and-couch-surfing/</guid>
+<pubDate>Sat, 05 Dec 2026 06:21:18 +0000</pubDate>
+<description>As new laws seek to curb 'lockbox tourism', Airbnb argues short-term rentals are 'an economic lifeline' for rural Ireland.</description>
+</item>
 <item>
 <title>The Kenyan slum fighting back against poverty tourism - The Irish Times</title>
 <link>https://www.irishtimes.com/world/africa/2026/11/09/the-kenyan-slum-fighting-back-against-poverty-tourism/</link>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.independent.ie/county/leitrim/british-ambassador-visits-leitrim-in-hope-of-strengthening-regional-links/a/162614086.html</guid>
 <pubDate>Mon, 05 Oct 2026 16:05:07 +0000</pubDate>
 <description>... Geopark to meet representatives from the Geopark Regenerative Tourism Network and Geopark Ambassador Network. Visits to Altachullion Viewpoint and ...</description>
-</item>
-<item>
-<title>US Pairs Up With Ireland and Others as Spain Boosts Family Travel Through Geoparks and ...</title>
-<link>https://www.travelandtourworld.com/news/article/p94gpdkmmmf3/</link>
-<guid isPermaLink="false">https://www.travelandtourworld.com/news/article/p94gpdkmmmf3/</guid>
-<pubDate>Mon, 05 Oct 2026 12:47:53 +0000</pubDate>
-<description>... Biosphere Reserves, mountain communities and nature parks while discovering local heritage. This broader travel model supports sustainable tourism ...</description>
 </item>
 </channel>
 </rss>
