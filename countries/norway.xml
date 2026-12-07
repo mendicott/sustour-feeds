@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/norway.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Norway. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Mon, 07 Dec 2026 09:10:07 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 21:13:13 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>Why Norway's Lofoten Islands Are Implementing a Vital Tourist Tax This Season</title>
@@ -21,6 +21,13 @@
 <guid isPermaLink="false">https://www.travelandtourworld.com/news/article/c8je5vgmci49/</guid>
 <pubDate>Sat, 05 Sep 2026 08:46:57 +0000</pubDate>
 <description>Netherlands And Norway Join Global Movement Against Tourism Pressure. Other European destinations are also strengthening overtourism policies.</description>
+</item>
+<item>
+<title>Norway Cruise Fee Set at 50 Kroner Per Passenger From 2027 - Deep Arrival</title>
+<link>https://deeparrival.com/news/norway-cruise-fee-50-kroner-january-1-2027/</link>
+<guid isPermaLink="false">https://deeparrival.com/news/norway-cruise-fee-50-kroner-january-1-2027/</guid>
+<pubDate>Mon, 07 Dec 2026 16:01:40 +0000</pubDate>
+<description>It limits the fee to municipalities with particularly heavy pressure from tourism ... Travel with children, Budget the fee for every passenger; Cruise ...</description>
 </item>
 <item>
 <title>Yukon tourism group joins Care for the Arctic push for responsible travel</title>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.forbes.com/sites/davidnikel/2026/10/05/norways-new-tourist-tax-is-running-into-problems-before-it-starts/</guid>
 <pubDate>Mon, 05 Oct 2026 17:55:44 +0000</pubDate>
 <description>Norway wants visitors to help pay for the pressures tourism puts on popular destinations. ... Forbes5 Travel Trends Fueling Scandinavia's Tourism BoomBy ...</description>
-</item>
-<item>
-<title>Norway's Nordland Puts Sustainable Tourism at the Centre of Lofoten Growth</title>
-<link>https://www.travelandtourworld.com/news/article/pq66h690tuj7/</link>
-<guid isPermaLink="false">https://www.travelandtourworld.com/news/article/pq66h690tuj7/</guid>
-<pubDate>Tue, 29 Sep 2026 07:06:14 +0000</pubDate>
-<description>Norway is tightening the focus on sustainable tourism in Nordland as Lofoten, Bodø and Andenes balance visitor growth with fragile Arctic nature.</description>
 </item>
 </channel>
 </rss>
