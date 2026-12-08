@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/hungary.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Hungary. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Tue, 08 Dec 2026 09:11:06 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 21:14:35 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>Budapest mayor proposes phasing out Airbnb rentals completely from the capital</title>
@@ -44,6 +44,13 @@
 <description>The measure has been implemented to tackle rising overtourism pressure, reduce summer traffic congestion, and preserve the UNESCO-listed heritage ...</description>
 </item>
 <item>
+<title>Budapest districts tighten Airbnb rules: What tourists need to know before booking</title>
+<link>https://dailynewshungary.com/budapest-districts-tighten-airbnb-rules/</link>
+<guid isPermaLink="false">https://dailynewshungary.com/budapest-districts-tighten-airbnb-rules/</guid>
+<pubDate>Tue, 08 Dec 2026 17:39:05 +0000</pubDate>
+<description>The changes are beginning to show in tourism figures. In 2024, Budapest had 6.6 short-term accommodation establishments per 1,000 residents. By 2026, ...</description>
+</item>
+<item>
 <title>Budapest council bans rentals in Buda Castle from 1 January 2028 - ad-hoc-news.de</title>
 <link>https://www.ad-hoc-news.de/unterhaltung/reisen/budapest-council-bans-rentals-in-buda-castle-from-1-january-2028/70542343</link>
 <guid isPermaLink="false">https://www.ad-hoc-news.de/unterhaltung/reisen/budapest-council-bans-rentals-in-buda-castle-from-1-january-2028/70542343</guid>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://report.az/en/amp/tourism/un-habitat-studies-balance-between-residents-and-tourists-in-icherisheher</guid>
 <pubDate>Sat, 26 Sep 2026 09:59:06 +0000</pubDate>
 <description>Representatives of tourism companies from Poland, Czechia and Hungary ... Demand for travel between Azerbaijani, Chinese citizens shows ...</description>
-</item>
-<item>
-<title>Car-free weekend event held in Budapest, Hungary - Global Times</title>
-<link>https://www.globaltimes.cn/page/202609/1370928.shtml</link>
-<guid isPermaLink="false">https://www.globaltimes.cn/page/202609/1370928.shtml</guid>
-<pubDate>Sun, 20 Sep 2026 02:46:06 +0000</pubDate>
-<description>... Budapest is holding a car-free weekend on Sept. 19-20 as part of European Mobility Week, promoting environmentally friendly and sustainable travel ...</description>
 </item>
 </channel>
 </rss>
