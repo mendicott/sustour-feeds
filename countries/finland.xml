@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/finland.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Finland. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Wed, 09 Dec 2026 09:08:57 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 21:13:57 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>Helsinki tops GDS-Index for third year amid record scores across the board - micebook.</title>
@@ -21,6 +21,13 @@
 <guid isPermaLink="false">https://www.hel.fi/en/business-and-work/helsinki-friend</guid>
 <pubDate>Tue, 15 Sep 2026 19:25:07 +0000</pubDate>
 <description>It falls under the concept of regenerative tourism: the kind of tourism that strengthens communities, fosters cross-cultural understanding and has a ...</description>
+</item>
+<item>
+<title>GNTO Scandinavia: Sustainable Greek Tourism Takes Centre Stage in Helsinki</title>
+<link>https://money-tourism.gr/en/gnto-scandinavia-sustainable-greek-tourism-takes-centre-stage-in-helsinki/</link>
+<guid isPermaLink="false">https://money-tourism.gr/en/gnto-scandinavia-sustainable-greek-tourism-takes-centre-stage-in-helsinki/</guid>
+<pubDate>Wed, 09 Dec 2026 19:16:43 +0000</pubDate>
+<description>Greece showcases sustainable tourism initiatives at a B2B travel industry event in Helsinki. – Paros, Syros, Kimolos and Alonissos highlight ...</description>
 </item>
 <item>
 <title>Turespaña culmina in Europa its cycle Spain Talks about sustainable tourism - Demócrata</title>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://victoriabuzz.com/2026/10/victoria-ranked-as-best-small-city-globally-for-sustainable-tourism/</guid>
 <pubDate>Tue, 06 Oct 2026 08:13:30 +0000</pubDate>
 <description>The cities to top the list were Helsinki, Finland in first ... Part of this strategy includes the annual IMPACT Sustainability Travel &amp; Tourism ...</description>
-</item>
-<item>
-<title>Helsinki Outshines Gothenburg, Copenhagen and More as World's Most Sustainable Travel ...</title>
-<link>https://www.travelandtourworld.com/news/article/1f1b7uak6x27/</link>
-<guid isPermaLink="false">https://www.travelandtourworld.com/news/article/1f1b7uak6x27/</guid>
-<pubDate>Tue, 06 Oct 2026 00:10:11 +0000</pubDate>
-<description>Climate change policies, eco-hotels, efficient transportation and destination management have seen Helsinki emerge as the leader in the sustainability ...</description>
 </item>
 </channel>
 </rss>

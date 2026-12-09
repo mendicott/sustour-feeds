@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/belgium.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Belgium. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Wed, 09 Dec 2026 09:08:57 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 21:13:57 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>European Charter for Sustainable Tourism &amp; Star Awards Ceremony 2026 - cor.europa.eu</title>
@@ -14,6 +14,13 @@
 <guid isPermaLink="false">https://www.cor.europa.eu/ga/node/26226</guid>
 <pubDate>Sun, 22 Nov 2026 09:09:23 +0000</pubDate>
 <description>The ECST and Star Awards Ceremony is the annual celebration of excellence in Sustainable Tourism within Europe's Protected Areas. Brussels ...</description>
+</item>
+<item>
+<title>EU and UN join forces to tackle tourism sustainability and crisis readiness - The Brussels Times</title>
+<link>https://www.brusselstimes.com/2441474/eu-and-un-join-forces-to-tackle-tourism-sustainability-and-crisis-readiness</link>
+<guid isPermaLink="false">https://www.brusselstimes.com/2441474/eu-and-un-join-forces-to-tackle-tourism-sustainability-and-crisis-readiness</guid>
+<pubDate>Wed, 09 Dec 2026 07:46:02 +0000</pubDate>
+<description>... travel services" intended to improve the quality of the travel experience. "This Cooperation Framework marks the first concrete step in putting ...</description>
 </item>
 <item>
 <title>New European strategy for sustainable tourism - Breaking Travel News</title>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://skift.com/2026/11/05/eus-sustainable-tourism-plan-aims-to-spread-visitors-out-with-no-funding-or-targets/</guid>
 <pubDate>Thu, 05 Nov 2026 14:05:21 +0000</pubDate>
 <description>... Brussels' vision for tourism across its economic bloc ... travel and tourism industry is responding, mitigating and adapting to climate change.</description>
-</item>
-<item>
-<title>BELGIUM-BRUSSELS-EC-BERLAYMONT-EUROPEAN-COMMISSION-COMMISSIONER</title>
-<link>https://www.reutersconnect.com/item/belgium-brussels-ec-berlaymont-european-commission-commissioner/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUhOU0xDUzAwMDJKTFE3Qw</link>
-<guid isPermaLink="false">https://www.reutersconnect.com/item/belgium-brussels-ec-berlaymont-european-commission-commissioner/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUhOU0xDUzAwMDJKTFE3Qw</guid>
-<pubDate>Wed, 04 Nov 2026 23:52:26 +0000</pubDate>
-<description>The press conference focused on the European strategy on sustainable tourism aiming to promote environmentally friendly travel policies across the ...</description>
 </item>
 </channel>
 </rss>

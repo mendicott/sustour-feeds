@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/mexico.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Mexico. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Wed, 09 Dec 2026 09:08:57 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 21:13:57 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>Does Tourism Belong Here? Launching The Routledge Handbook on Regenerative ...</title>
@@ -58,6 +58,13 @@
 <description>Mexico launched its 2026-2030 Sustainable Tourism Policy to strengthen sustainability and climate resilience nationwide.</description>
 </item>
 <item>
+<title>The problem with tourism in Mexico — and how Chiapas can change it</title>
+<link>https://mexiconewsdaily.com/travel/problem-with-tourism-mexico-chiapas-change/</link>
+<guid isPermaLink="false">https://mexiconewsdaily.com/travel/problem-with-tourism-mexico-chiapas-change/</guid>
+<pubDate>Wed, 09 Dec 2026 14:09:10 +0000</pubDate>
+<description>Environmentally and economically sustainable tourism. On an environmental level, Peralta de Legarreta believes in an approach called "regenerative ...</description>
+</item>
+<item>
 <title>Oaxaca city has Mexico's first Inventory of Intangible Cultural - UNESCO</title>
 <link>https://www.unesco.org/en/articles/oaxaca-city-has-mexicos-first-inventory-intangible-cultural-heritage-linked-urban-planning-and</link>
 <guid isPermaLink="false">https://www.unesco.org/en/articles/oaxaca-city-has-mexicos-first-inventory-intangible-cultural-heritage-linked-urban-planning-and</guid>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://mexicobusiness.news/sustainability/news/sectur-semarnat-develop-tourism-sustainability-system</guid>
 <pubDate>Thu, 19 Nov 2026 18:18:28 +0000</pubDate>
 <description>SECTUR, SEMARNAT will develop the National System of Tourism Sustainability Indicators (SNIST) through 2027 to guide sustainable destination ...</description>
-</item>
-<item>
-<title>Mexico Announces National Sustainable Tourism Monitoring System to Protect Natural ...</title>
-<link>https://www.travelandtourworld.com/news/article/cf8hcaykq1ta/</link>
-<guid isPermaLink="false">https://www.travelandtourworld.com/news/article/cf8hcaykq1ta/</guid>
-<pubDate>Sat, 07 Nov 2026 23:17:52 +0000</pubDate>
-<description>Announced on 6 November 2026, the initiative will establish a framework for monitoring tourism ... impacts associated with tourism while ...</description>
 </item>
 </channel>
 </rss>
