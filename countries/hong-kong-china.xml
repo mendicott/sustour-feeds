@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/hong-kong-china.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Hong Kong (China). Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Tue, 08 Dec 2026 21:14:35 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 09:08:57 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>Visitors urge Hong Kong to ease restrictions as Sai Kung trail registration begins</title>
@@ -28,6 +28,13 @@
 <guid isPermaLink="false">https://hongkongfp.com/2026/08/24/trial-booking-system-for-sai-kung-geopark-trail-launches-in-bid-to-curb-overtourism/</guid>
 <pubDate>Mon, 24 Aug 2026 11:23:32 +0000</pubDate>
 <description>Overcrowding. Hong Kong's popular nature spots have been grappling with overtourism, especially during peak travel seasons for mainland Chinese ...</description>
+</item>
+<item>
+<title>HKU and Airbnb Launch Village Tourism Programme</title>
+<link>https://lead.hku.hk/en/news/2026/12/hku-and-airbnb-launch-village-tourism-programme/</link>
+<guid isPermaLink="false">https://lead.hku.hk/en/news/2026/12/hku-and-airbnb-launch-village-tourism-programme/</guid>
+<pubDate>Wed, 09 Dec 2026 06:44:15 +0000</pubDate>
+<description>The initiative will connect academia, industry and local communities to develop sustainable tourism experiences rooted in Hong Kong's rural ...</description>
 </item>
 <item>
 <title>Elevating the paradigm to boost HK's economy: from tourism volume to sustainable value</title>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.scmp.com/news/hong-kong/health-environment/article/3369108/can-hong-kong-protect-its-eco-sensitive-sites-amid-golden-week-overtourism-fears</guid>
 <pubDate>Tue, 29 Sep 2026 00:33:54 +0000</pubDate>
 <description>Can Hong Kong protect its eco-sensitive sites amid 'golden week' overtourism fears? City bracing for 1.29 million mainland visitors, with places ...</description>
-</item>
-<item>
-<title>PATA and Content With Purpose Launch Tourism With Purpose Se - Nomad Lawyer</title>
-<link>https://www.nomadlawyer.org/pata-and-content-with-purpose-launch-tourism-with-purpose-series-for-the-sustainable-asia-pacific-travel-growth</link>
-<guid isPermaLink="false">https://www.nomadlawyer.org/pata-and-content-with-purpose-launch-tourism-with-purpose-series-for-the-sustainable-asia-pacific-travel-growth</guid>
-<pubDate>Thu, 17 Sep 2026 06:32:15 +0000</pubDate>
-<description>Destination Stewardship, Hawai'i Tourism Authority, Managing overtourism and resource protection ; Academic Integration, Hong Kong Metropolitan ...</description>
 </item>
 </channel>
 </rss>

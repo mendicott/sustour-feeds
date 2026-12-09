@@ -6,8 +6,15 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/ireland.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Ireland. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Tue, 08 Dec 2026 21:14:35 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 09:08:57 +0000</lastBuildDate>
 <language>en</language>
+<item>
+<title>Luke: New documentary explores life in a place taken over by tourism - Dublin InQuirer</title>
+<link>https://www.dublininquirer.com/luke-new-documentary-explores-life-in-a-place-taken-over-by-tourism/</link>
+<guid isPermaLink="false">https://www.dublininquirer.com/luke-new-documentary-explores-life-in-a-place-taken-over-by-tourism/</guid>
+<pubDate>Wed, 09 Dec 2026 01:43:26 +0000</pubDate>
+<description>Although, in director Gar O'Rourke's "The Siege of Paradise", it's not Dublin – but Italy's Cinque Terre.</description>
+</item>
 <item>
 <title>Lockbox tourism and Dingle's housing crisis: 'I can name 10 people working here and couch surfing'</title>
 <link>https://www.irishtimes.com/life-style/people/2026/12/05/lockbox-tourism-and-dingles-housing-crisis-i-can-name-10-people-working-here-and-couch-surfing/</link>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.tourismireland.com/news-and-press-releases/press-releases/article/us-tour-operators-explore-the-island-of-ireland-s-sustainable-tourism-experiences</guid>
 <pubDate>Tue, 06 Oct 2026 15:16:28 +0000</pubDate>
 <description>Six tour operators from the United States – all specialists in sustainable travel – have been exploring the island of Ireland, as guests of ...</description>
-</item>
-<item>
-<title>British Ambassador visits Leitrim in hope of strengthening regional links | Irish Independent</title>
-<link>https://www.independent.ie/county/leitrim/british-ambassador-visits-leitrim-in-hope-of-strengthening-regional-links/a/162614086.html</link>
-<guid isPermaLink="false">https://www.independent.ie/county/leitrim/british-ambassador-visits-leitrim-in-hope-of-strengthening-regional-links/a/162614086.html</guid>
-<pubDate>Mon, 05 Oct 2026 16:05:07 +0000</pubDate>
-<description>... Geopark to meet representatives from the Geopark Regenerative Tourism Network and Geopark Ambassador Network. Visits to Altachullion Viewpoint and ...</description>
 </item>
 </channel>
 </rss>

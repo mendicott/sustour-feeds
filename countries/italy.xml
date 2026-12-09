@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/italy.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Italy. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Tue, 08 Dec 2026 21:14:35 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 09:08:57 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>These popular tourist destinations are battling overtourism – here's where to go instead</title>
@@ -28,6 +28,13 @@
 <guid isPermaLink="false">https://www.travelandtourworld.com/news/article/lah8spefggvv/</guid>
 <pubDate>Mon, 06 Jul 2026 07:57:09 +0000</pubDate>
 <description>Calanques visitor caps return in France for 2026, limiting access to Mediterranean beaches to curb overtourism and protect fragile ecosystems.</description>
+</item>
+<item>
+<title>Luke: New documentary explores life in a place taken over by tourism - Dublin InQuirer</title>
+<link>https://www.dublininquirer.com/luke-new-documentary-explores-life-in-a-place-taken-over-by-tourism/</link>
+<guid isPermaLink="false">https://www.dublininquirer.com/luke-new-documentary-explores-life-in-a-place-taken-over-by-tourism/</guid>
+<pubDate>Wed, 09 Dec 2026 01:43:26 +0000</pubDate>
+<description>Although, in director Gar O'Rourke's "The Siege of Paradise", it's not Dublin – but Italy's Cinque Terre.</description>
 </item>
 <item>
 <title>Naples' Rione Sanità Competes for Global Sustainable Tourism Award - Il Mattino</title>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.wantedinrome.com/news/is-the-future-of-italian-tourism-in-the-countryside.html</guid>
 <pubDate>Wed, 25 Nov 2026 16:30:04 +0000</pubDate>
 <description>Rome, Venice and Florence are crowded while small villages struggle. Could slow tourism and walking routes spread visitors and income more evenly?</description>
-</item>
-<item>
-<title>Milan hosts Italy–Spain talks on sustainable tourism - inITALY</title>
-<link>https://www.initaly.it/en/articolo/a-milano-il-confronto-tra-italia-e-spagna-sul-turismo-sostenibile-44289</link>
-<guid isPermaLink="false">https://www.initaly.it/en/articolo/a-milano-il-confronto-tra-italia-e-spagna-sul-turismo-sostenibile-44289</guid>
-<pubDate>Mon, 23 Nov 2026 23:33:52 +0000</pubDate>
-<description>Italian and Spanish institutions, analysts and tourism professionals discussed ways to rethink hospitality and distribute visitor flows more evenly.</description>
 </item>
 </channel>
 </rss>
