@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/belgium.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Belgium. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Thu, 10 Dec 2026 09:09:29 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 21:14:19 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>European Charter for Sustainable Tourism &amp; Star Awards Ceremony 2026 - cor.europa.eu</title>
@@ -14,6 +14,13 @@
 <guid isPermaLink="false">https://www.cor.europa.eu/ga/node/26226</guid>
 <pubDate>Sun, 22 Nov 2026 09:09:23 +0000</pubDate>
 <description>The ECST and Star Awards Ceremony is the annual celebration of excellence in Sustainable Tourism within Europe's Protected Areas. Brussels ...</description>
+</item>
+<item>
+<title>Italy and Spain lead the way at Europe's sustainable tourism awards - Travel Tomorrow</title>
+<link>https://traveltomorrow.com/italy-and-spain-lead-the-way-at-europes-sustainable-tourism-awards/</link>
+<guid isPermaLink="false">https://traveltomorrow.com/italy-and-spain-lead-the-way-at-europes-sustainable-tourism-awards/</guid>
+<pubDate>Thu, 10 Dec 2026 11:17:16 +0000</pubDate>
+<description>Three Italian and Spanish businesses will be honoured at the 2026 STAR Awards in Brussels for their commitment to sustainable tourism and ...</description>
 </item>
 <item>
 <title>EU and UN join forces to tackle tourism sustainability and crisis readiness - The Brussels Times</title>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.cor.europa.eu/fr/node/26172</guid>
 <pubDate>Mon, 09 Nov 2026 09:22:23 +0000</pubDate>
 <description>Sustainable Tourism in Atlantic Coastal Areas. Brussels (Belgium). 14:00 - 17:30 (Brussels time). 25 novembre 2026. Conférence. BIOEAST conference.</description>
-</item>
-<item>
-<title>EU's Sustainable Tourism Plan Aims to Spread Visitors Out — With No Funding or Targets</title>
-<link>https://skift.com/2026/11/05/eus-sustainable-tourism-plan-aims-to-spread-visitors-out-with-no-funding-or-targets/</link>
-<guid isPermaLink="false">https://skift.com/2026/11/05/eus-sustainable-tourism-plan-aims-to-spread-visitors-out-with-no-funding-or-targets/</guid>
-<pubDate>Thu, 05 Nov 2026 14:05:21 +0000</pubDate>
-<description>... Brussels' vision for tourism across its economic bloc ... travel and tourism industry is responding, mitigating and adapting to climate change.</description>
 </item>
 </channel>
 </rss>

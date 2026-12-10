@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/norway.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Norway. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Thu, 10 Dec 2026 09:09:29 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 21:14:19 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>Why Norway's Lofoten Islands Are Implementing a Vital Tourist Tax This Season</title>
@@ -21,6 +21,13 @@
 <guid isPermaLink="false">https://www.travelandtourworld.com/news/article/c8je5vgmci49/</guid>
 <pubDate>Sat, 05 Sep 2026 08:46:57 +0000</pubDate>
 <description>Netherlands And Norway Join Global Movement Against Tourism Pressure. Other European destinations are also strengthening overtourism policies.</description>
+</item>
+<item>
+<title>Norway approves new cruise passenger levy for 2027 - Travel Tomorrow</title>
+<link>https://traveltomorrow.com/norway-approves-new-cruise-passenger-levy-for-2027/</link>
+<guid isPermaLink="false">https://traveltomorrow.com/norway-approves-new-cruise-passenger-levy-for-2027/</guid>
+<pubDate>Thu, 10 Dec 2026 13:57:20 +0000</pubDate>
+<description>Norway has adopted a new tax regime for cruises, aimed at giving destinations where tourism is creating the greatest pressure the chance to ...</description>
 </item>
 <item>
 <title>Norway Clears Way for Municipalities to Tax Cruise Passengers From 2027</title>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://yukon-news.com/2026/11/26/yukon-tourism-group-joins-care-for-the-arctic-push-for-responsible-travel/</guid>
 <pubDate>Thu, 26 Nov 2026 16:26:01 +0000</pubDate>
 <description>... Tourism Network. Originally developed by the Arctic Sweden Visitors Board and adopted by fellow Arctic countries Norway and Finland, the framework ...</description>
-</item>
-<item>
-<title>Following The Herd: On The Spring Reindeer Migration With Norway's Sámi</title>
-<link>https://www.countryandtownhouse.com/travel/sami-norway-travel-guide/</link>
-<guid isPermaLink="false">https://www.countryandtownhouse.com/travel/sami-norway-travel-guide/</guid>
-<pubDate>Tue, 24 Nov 2026 01:56:34 +0000</pubDate>
-<description>Kate Eshelby joins Norway's Sámi people on their Arctic migration– where tourists are now a vital part of keeping the tradition alive.</description>
 </item>
 </channel>
 </rss>
