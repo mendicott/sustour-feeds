@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/philippines.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Philippines. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Fri, 11 Dec 2026 09:08:52 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 21:12:48 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>Bill guaranteeing communities' share of tourism revenue pushed - Philippine News Agency</title>
@@ -14,6 +14,13 @@
 <guid isPermaLink="false">https://www.pna.gov.ph/articles/1284762</guid>
 <pubDate>Thu, 24 Sep 2026 10:57:31 +0000</pubDate>
 <description>House Bill No. 3110 or the Community-Based Tourism (CBT) bill requires the establishment of transparent revenue-sharing mechanisms between LGUs ...</description>
+</item>
+<item>
+<title>Beyond the beaches: discovering the Philippines through its people, culture and cuisine</title>
+<link>https://www.euronews.com/2026/12/11/beyond-the-beaches-discovering-the-philippines-through-its-people-culture-and-cuisine</link>
+<guid isPermaLink="false">https://www.euronews.com/2026/12/11/beyond-the-beaches-discovering-the-philippines-through-its-people-culture-and-cuisine</guid>
+<pubDate>Fri, 11 Dec 2026 15:08:30 +0000</pubDate>
+<description>In the Philippines, dreamweavers, saltmakers and surf guides show how community-based tourism protects culture, nature and livelihoods across the ...</description>
 </item>
 <item>
 <title>Bohol keeps UNESCO geopark status with green card - Philippine Information Agency</title>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://manilastandard.net/business/314820727/bohol-retains-unesco-global-geopark-status-for-four-more-years.html</guid>
 <pubDate>Fri, 20 Nov 2026 01:01:32 +0000</pubDate>
 <description>The Bohol Island UNESCO Global Geopark has been unanimously granted a Green Card by the UNESCO Global Geoparks Council, securing another four ...</description>
-</item>
-<item>
-<title>Solon: Avoid desecrating sacred tribal traditions - Manila Standard</title>
-<link>https://manilastandard.net/news/314813667/solon-avoid-desecrating-sacred-tribal-traditions.html</link>
-<guid isPermaLink="false">https://manilastandard.net/news/314813667/solon-avoid-desecrating-sacred-tribal-traditions.html</guid>
-<pubDate>Wed, 04 Nov 2026 02:38:26 +0000</pubDate>
-<description>A gentle reminder to our tour operators: please respect the traditions of Indigenous Peoples, and do not view them merely as opportunities for tourism ...</description>
 </item>
 </channel>
 </rss>

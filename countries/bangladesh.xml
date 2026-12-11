@@ -6,8 +6,15 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/bangladesh.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Bangladesh. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Fri, 11 Dec 2026 09:08:52 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 21:12:48 +0000</lastBuildDate>
 <language>en</language>
+<item>
+<title>Saint Martin's drowning in tourism, waste - Daily Observer</title>
+<link>https://observerbd.com/news/612811</link>
+<guid isPermaLink="false">https://observerbd.com/news/612811</guid>
+<pubDate>Fri, 11 Dec 2026 16:45:31 +0000</pubDate>
+<description>Saint Martin's, Bangladesh's only coral island, is a picture of nature's quiet splendour, where turquoise waters embrace coral reefs, coastal.</description>
+</item>
 <item>
 <title>Clean air and environment essential for sustainable tourism development - Dhaka Magazine</title>
 <link>https://dhakamagazine.com/en/article/6418/clean-air-and-environment-essential-for-sustainable-tourism-development-rashiduzzaman-millat</link>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.dhakatribune.com/amp/bangladesh/422876/saint-martin%E2%80%99s-island-to-reopen-to-tourists-on</guid>
 <pubDate>Sun, 25 Oct 2026 12:05:50 +0000</pubDate>
 <description>The Ministry of Environment, Forest and Climate Change issued an order to this effect on Sunday. ... Tourist travel to Saint Martin closed for 9 months ...</description>
-</item>
-<item>
-<title>Bangladesh's Saint Martin's Island to reopen to tourists from Nov 1 under new restrictions</title>
-<link>https://bdnews24.com/bangladesh/neky9v6eod</link>
-<guid isPermaLink="false">https://bdnews24.com/bangladesh/neky9v6eod</guid>
-<pubDate>Sun, 25 Oct 2026 11:41:52 +0000</pubDate>
-<description>Tourism restrictions on Saint Martin's Island, Bangladesh's only ... Travel &amp; Tourism. Features. Technology · Lifestyle · Entertainment. Op/Ed. 1971 ...</description>
 </item>
 </channel>
 </rss>

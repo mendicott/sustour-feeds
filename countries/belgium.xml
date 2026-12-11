@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/belgium.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Belgium. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Fri, 11 Dec 2026 09:08:52 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 21:12:48 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>European Charter for Sustainable Tourism &amp; Star Awards Ceremony 2026 - cor.europa.eu</title>
@@ -14,6 +14,13 @@
 <guid isPermaLink="false">https://www.cor.europa.eu/ga/node/26226</guid>
 <pubDate>Sun, 22 Nov 2026 09:09:23 +0000</pubDate>
 <description>The ECST and Star Awards Ceremony is the annual celebration of excellence in Sustainable Tourism within Europe's Protected Areas. Brussels ...</description>
+</item>
+<item>
+<title>How Europe can spread tourism beyond its busiest destinations in 2027 - Travel Tomorrow</title>
+<link>https://traveltomorrow.com/how-europe-can-spread-tourism-beyond-its-busiest-destinations-in-2027/</link>
+<guid isPermaLink="false">https://traveltomorrow.com/how-europe-can-spread-tourism-beyond-its-busiest-destinations-in-2027/</guid>
+<pubDate>Fri, 11 Dec 2026 16:55:40 +0000</pubDate>
+<description>... Tourism, held at the Press Club Brussels Europe on 10 December. The discussion explored how the European Commission's Sustainable Tourism Strategy ...</description>
 </item>
 <item>
 <title>Italy and Spain lead the way at Europe's sustainable tourism awards - Travel Tomorrow</title>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.travolution.com/en/mobility/sustainable-tourism-europe-aims-to-change-the-model</guid>
 <pubDate>Mon, 09 Nov 2026 13:07:17 +0000</pubDate>
 <description>Brussels is betting on support for SMEs, better management of tourist flows and a twin digital and green transition, underpinned by an action ...</description>
-</item>
-<item>
-<title>AgroTour: Sustainable agritourism for socio-economic development and environmental ...</title>
-<link>https://www.cor.europa.eu/fr/node/26172</link>
-<guid isPermaLink="false">https://www.cor.europa.eu/fr/node/26172</guid>
-<pubDate>Mon, 09 Nov 2026 09:22:23 +0000</pubDate>
-<description>Sustainable Tourism in Atlantic Coastal Areas. Brussels (Belgium). 14:00 - 17:30 (Brussels time). 25 novembre 2026. Conférence. BIOEAST conference.</description>
 </item>
 </channel>
 </rss>
