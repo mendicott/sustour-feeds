@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/south-africa.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for South Africa. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Thu, 10 Dec 2026 21:14:19 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 09:08:52 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>South Africa Launches Piketberg Eco Tourism Route - Travel And Tour World</title>
@@ -28,6 +28,13 @@
 <guid isPermaLink="false">https://www.pressreader.com/south-africa/the-independent-on-saturday/20260815/282239492455405</guid>
 <pubDate>Sat, 15 Aug 2026 01:06:46 +0000</pubDate>
 <description>What does 'sustainable travel' actually mean in SA? 2026-08-15 - LUTHO PASIYA Tourism · South Africa News · Animals · Ecology · Travel · Wildlife · ...</description>
+</item>
+<item>
+<title>Wild Things, You Make My Heart Sing - Zoomer</title>
+<link>https://zoomer.com/travel/destinations/2026/12/10/wild-things-you-make-my-heart-sing</link>
+<guid isPermaLink="false">https://zoomer.com/travel/destinations/2026/12/10/wild-things-you-make-my-heart-sing</guid>
+<pubDate>Thu, 10 Dec 2026 21:06:14 +0000</pubDate>
+<description>A high-stakes black rhino release in South Africa reveals what meaningful conservation looks like – and why responsible tourism matters.</description>
 </item>
 <item>
 <title>Inside the 20-year effort to restore South Africa's eastern Kalahari - Getaway Magazine</title>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.bignewsnetwork.com/news/279397394/whose-vision-of-development-counts-south-africa-amadiba-communities-made-maps-of-what-matters</guid>
 <pubDate>Sun, 25 Oct 2026 06:48:07 +0000</pubDate>
 <description>They make collective decisions over land use, including the mananagement of community-led ecotourism. ... Cape Town News · Cardiff News · Central ...</description>
-</item>
-<item>
-<title>South Africa's Babanango reserve is a community-led rewilding effort - The Globe and Mail</title>
-<link>https://www.theglobeandmail.com/life/style/travel/article-safari-south-africa-babanango/</link>
-<guid isPermaLink="false">https://www.theglobeandmail.com/life/style/travel/article-safari-south-africa-babanango/</guid>
-<pubDate>Sat, 17 Oct 2026 15:01:05 +0000</pubDate>
-<description>... sustainable tourism. Unlike many African reserves that were established through government action or private sale, Babanango began thanks to an ...</description>
 </item>
 </channel>
 </rss>

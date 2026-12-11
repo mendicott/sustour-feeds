@@ -6,8 +6,15 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/lebanon.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Lebanon. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Thu, 10 Dec 2026 21:14:19 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 09:08:52 +0000</lastBuildDate>
 <language>en</language>
+<item>
+<title>Bchaleh: Only Lebanese Village in UN Best Tourism Villages - Daily Beirut</title>
+<link>https://dailybeirut.com/en/lebanon-news/bchaleh-only-lebanese-village-un-tourism-best-villages-2026/</link>
+<guid isPermaLink="false">https://dailybeirut.com/en/lebanon-news/bchaleh-only-lebanese-village-un-tourism-best-villages-2026/</guid>
+<pubDate>Fri, 11 Dec 2026 06:49:02 +0000</pubDate>
+<description>UN Tourism selects Bchaleh as Lebanon's sole entry for the 2026 Best Tourism Villages list, honoring its sustainable heritage and olive culture ...</description>
+</item>
 <item>
 <title>Lebanon's Chouf Biosphere Reserve Expands Sustainable Hiking Access</title>
 <link>https://www.travelandtourworld.com/news/article/l6r4cnoowkbf/</link>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.lebanondemocrat.com/maconcounty/news/national/europe-is-cracking-down-on-green-hotels-here-s-what-changed-on-sept-27/article_4889d537-c13c-5368-890c-649c60339498.html</guid>
 <pubDate>Tue, 29 Sep 2026 15:34:32 +0000</pubDate>
 <description>On September 9, Britain's Advertising Standards Authority (ASA) published rulings against Thomas Cook, loveholidays and DialAFlight over travel ads ...</description>
-</item>
-<item>
-<title>Lebanon launches cedar campaign to preserve heritage - YouTube</title>
-<link>https://www.youtube.com/watch?v=fcyIsczKqo0</link>
-<guid isPermaLink="false">https://www.youtube.com/watch?v=fcyIsczKqo0</guid>
-<pubDate>Tue, 29 Sep 2026 15:11:48 +0000</pubDate>
-<description>But with the trees now threatened by climate change, students from across Lebanon have joined a campaign to plant thousands of saplings to ...</description>
 </item>
 </channel>
 </rss>
