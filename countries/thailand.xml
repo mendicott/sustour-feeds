@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/thailand.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Thailand. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Sat, 12 Dec 2026 09:09:51 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 21:10:20 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>The Thai beach ruined by tourist crowds that's coming back to life - i Newspaper</title>
@@ -35,6 +35,13 @@
 <guid isPermaLink="false">https://www.travelandtourworld.com/news/article/s1zg1s0ip47d/</guid>
 <pubDate>Mon, 27 Jul 2026 16:31:11 +0000</pubDate>
 <description>New Zealand's sustainable tourism approach includes stronger visitor awareness campaigns, conservation funding and responsible travel expectations.</description>
+</item>
+<item>
+<title>A 600-Year-Old Village Shows How Culture Can Be A Livelihood, Not A Performance</title>
+<link>https://www.nationthailand.com/life/travel/40074535</link>
+<guid isPermaLink="false">https://www.nationthailand.com/life/travel/40074535</guid>
+<pubDate>Sat, 12 Dec 2026 04:56:13 +0000</pubDate>
+<description>... Tourism Standard and the Thailand Tourism Award, widely ... The community's work also aligns with several United Nations Sustainable Development ...</description>
 </item>
 <item>
 <title>Thailand's Bohin turn years of conservation into a locally managed marine area - IUCN</title>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.vietnam.vn/en/danh-thuc-tiem-nang-van-hoa-du-lich-tao-sinh-ke-giam-ngheo-ben-vung</guid>
 <pubDate>Sun, 29 Nov 2026 11:54:38 +0000</pubDate>
 <description>TPO - With its advantages in forest resources, natural landscapes, and the unique cultural identity of the Thai ethnic group, Hung Chan commune ...</description>
-</item>
-<item>
-<title>Agoda and GSTC Deliver Thailand's First Accessibility and Inclusion in Hospitality Training</title>
-<link>https://www.webwire.com/ViewPressRel.asp?aId=364729</link>
-<guid isPermaLink="false">https://www.webwire.com/ViewPressRel.asp?aId=364729</guid>
-<pubDate>Thu, 26 Nov 2026 14:42:29 +0000</pubDate>
-<description>Digital travel platform Agoda and the Global Sustainable Tourism Council (GSTC) delivered Thailand's first GSTC Accessibility &amp; Inclusion in ...</description>
 </item>
 </channel>
 </rss>
