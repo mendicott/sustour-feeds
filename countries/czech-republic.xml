@@ -6,8 +6,15 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/czech-republic.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Czech Republic. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Fri, 11 Dec 2026 21:12:48 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 09:09:51 +0000</lastBuildDate>
 <language>en</language>
+<item>
+<title>Overtourism in Prague: Locals Are Avoiding the Old Town - Bluewin</title>
+<link>https://www.bluewin.ch/en/lifestyle/back-home-after-25-years-she-barely-recognizes-much-of-it-li.3708428</link>
+<guid isPermaLink="false">https://www.bluewin.ch/en/lifestyle/back-home-after-25-years-she-barely-recognizes-much-of-it-li.3708428</guid>
+<pubDate>Fri, 11 Dec 2026 22:54:45 +0000</pubDate>
+<description>The problem is apparently not just how many people travel to the Czech capital, but above all, where they are staying. ... Prague because of tourism.</description>
+</item>
 <item>
 <title>Six winners named at 2026 Global Responsible Tourism Awards in London</title>
 <link>https://traveltomorrow.com/six-winners-named-at-2026-global-responsible-tourism-awards-in-london/</link>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://aroundprague.cz/en/news/science/scotland-s-rare-atlantic-rainforest-wins-nearly-6-million-lottery-grant</guid>
 <pubDate>Wed, 11 Nov 2026 14:58:56 +0000</pubDate>
 <description>Our Rainforest Futures is an Alliance for Scotland's Rainforest project ... Physicists Find a Math Fix for Time-Travel Paradoxes, With a Catch.</description>
-</item>
-<item>
-<title>Nearly All Shallow-Water Coral Reefs Face Collapse by 2075, IUCN Warns - Around Prague</title>
-<link>https://aroundprague.cz/en/news/science/nearly-all-shallow-water-coral-reefs-face-collapse-by-2075-iucn-warns</link>
-<guid isPermaLink="false">https://aroundprague.cz/en/news/science/nearly-all-shallow-water-coral-reefs-face-collapse-by-2075-iucn-warns</guid>
-<pubDate>Fri, 23 Oct 2026 00:29:26 +0000</pubDate>
-<description>They also supply food to hundreds of millions of people, protect shorelines from storms and erosion, and support tourism and coastal businesses, ...</description>
 </item>
 </channel>
 </rss>

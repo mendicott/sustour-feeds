@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/zimbabwe.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Zimbabwe. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Fri, 11 Dec 2026 21:12:48 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 09:09:51 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>KAZA launches regenerative tourism initiative - Informanté</title>
@@ -44,6 +44,13 @@
 <description>... Botswana, Namibia, Zambia and Zimbabwe - across a shared landscape of ... © 2026 Copyright ATTA® - The African Travel and Tourism Association.</description>
 </item>
 <item>
+<title>Kariba rallies to clean up Antelope Islands - NewsDay Zimbabwe</title>
+<link>https://newsday.co.zw/article/kariba-rallies-to-clean-up-antelope-islands-4</link>
+<guid isPermaLink="false">https://newsday.co.zw/article/kariba-rallies-to-clean-up-antelope-islands-4</guid>
+<pubDate>Fri, 11 Dec 2026 16:02:15 +0000</pubDate>
+<description>The initiative, held under Operation Clean Kariba, aimed to restore the island's ecosystem while promoting sustainable tourism in the resort town. The ...</description>
+</item>
+<item>
 <title>Zimbabwe bids to host 2027 UN Tourism Africa flagship event</title>
 <link>https://newsday.co.zw/article/zimbabwe-bids-to-host-2027-un-tourism-africa-flagship-event</link>
 <guid isPermaLink="false">https://newsday.co.zw/article/zimbabwe-bids-to-host-2027-un-tourism-africa-flagship-event</guid>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.thezimbabwean.co/2026/11/how-a-ranger-station-transformed-hwanges-makona-landscape/</guid>
 <pubDate>Thu, 12 Nov 2026 04:35:28 +0000</pubDate>
 <description>... conservation-led tourism. Each investment strengthens ZimParks' ability ... Travel · Human Rights. © The Zimbabwean 2005 - 2026.</description>
-</item>
-<item>
-<title>Victoria Falls entrepreneur flies Zimbabwe flag high at London's World Travel Market</title>
-<link>https://www.heraldonline.co.zw/victoria-falls-entrepreneur-flies-zimbabwe-flag-high-at-londons-world-travel-market/</link>
-<guid isPermaLink="false">https://www.heraldonline.co.zw/victoria-falls-entrepreneur-flies-zimbabwe-flag-high-at-londons-world-travel-market/</guid>
-<pubDate>Thu, 05 Nov 2026 11:49:08 +0000</pubDate>
-<description>"I am the founder and CEO of Beyond Impact, a sustainability management company helping tourism businesses make sustainability measurable, provable, ...</description>
 </item>
 </channel>
 </rss>

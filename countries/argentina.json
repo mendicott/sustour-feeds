@@ -7,6 +7,13 @@
   "language": "en",
   "items": [
     {
+      "id": "https://www.gulftoday.ae/news/2026/12/11/shees-named-among-best-tourism-villages-by-un-tourism-2026",
+      "url": "https://www.gulftoday.ae/news/2026/12/11/shees-named-among-best-tourism-villages-by-un-tourism-2026",
+      "title": "Shees village in Sharjah named among Best Tourism Villages by UN Tourism 2026",
+      "content_text": "UN Tourism unveiled the list at its official ceremony in the Argentine capital, Buenos Aires, on Thursday 10th December 2026, as part of the ...",
+      "date_published": "2026-12-11T22:52:43+00:00"
+    },
+    {
       "id": "https://borgenproject.org/transport-and-tourism/",
       "url": "https://borgenproject.org/transport-and-tourism/",
       "title": "Sustainable Transport and Tourism: Reducing Poverty in Argentina - The Borgen Project",
@@ -68,13 +75,6 @@
       "title": "Mexico Joins Brazil, Peru, Colombia, Jamaica, Argentina, Dominican Republic and More in ...",
       "content_text": "UNESCO expands sustainable tourism and heritage safeguarding across Latin America & Caribbean to build climate resilience and community growth.",
       "date_published": "2026-06-15T16:07:31+00:00"
-    },
-    {
-      "id": "https://esgnews.com/verra-certifies-first-government-led-jurisdictional-forest-carbon-program-in-argentina/",
-      "url": "https://esgnews.com/verra-certifies-first-government-led-jurisdictional-forest-carbon-program-in-argentina/",
-      "title": "Verra Certifies First Government-Led Jurisdictional Forest Carbon Program In Argentina",
-      "content_text": "Verra has approved its first government-led provincial forest carbon program under the VCS Jurisdictional and Nested REDD+ Framework.",
-      "date_published": "2026-06-04T00:54:10+00:00"
     }
   ]
 }
