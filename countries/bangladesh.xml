@@ -6,8 +6,15 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/bangladesh.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Bangladesh. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Mon, 14 Dec 2026 09:06:42 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 21:09:40 +0000</lastBuildDate>
 <language>en</language>
+<item>
+<title>Community-based tourism can boost local incomes - The Daily Star</title>
+<link>https://www.thedailystar.net/news/bangladesh/news/community-based-tourism-can-boost-local-incomes-4361176</link>
+<guid isPermaLink="false">https://www.thedailystar.net/news/bangladesh/news/community-based-tourism-can-boost-local-incomes-4361176</guid>
+<pubDate>Mon, 14 Dec 2026 18:20:58 +0000</pubDate>
+<description>Community-based tourism can help local people across Bangladesh earn extra income while preserving their traditional livelihoods, speakers said at ...</description>
+</item>
 <item>
 <title>Saint Martin's drowning in tourism, waste - Daily Observer</title>
 <link>https://observerbd.com/news/612811</link>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://thefinancialexpress.com.bd/national/saint-martins-island-to-reopen-to-tourists-from-nov-1</guid>
 <pubDate>Sun, 25 Oct 2026 12:24:38 +0000</pubDate>
 <description>Tourism restrictions on Saint Martin's Island, Bangladesh's only coral ... travel there until Mar 15, 2027, under specific rules. The ...</description>
-</item>
-<item>
-<title>Saint Martin's Island to reopen to tourists on November 1 - Dhaka Tribune</title>
-<link>https://www.dhakatribune.com/amp/bangladesh/422876/saint-martin%E2%80%99s-island-to-reopen-to-tourists-on</link>
-<guid isPermaLink="false">https://www.dhakatribune.com/amp/bangladesh/422876/saint-martin%E2%80%99s-island-to-reopen-to-tourists-on</guid>
-<pubDate>Sun, 25 Oct 2026 12:05:50 +0000</pubDate>
-<description>The Ministry of Environment, Forest and Climate Change issued an order to this effect on Sunday. ... Tourist travel to Saint Martin closed for 9 months ...</description>
 </item>
 </channel>
 </rss>

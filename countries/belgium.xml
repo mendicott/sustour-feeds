@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/belgium.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Belgium. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Mon, 14 Dec 2026 09:06:42 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 21:09:40 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>European Charter for Sustainable Tourism &amp; Star Awards Ceremony 2026 - cor.europa.eu</title>
@@ -14,6 +14,13 @@
 <guid isPermaLink="false">https://www.cor.europa.eu/ga/node/26226</guid>
 <pubDate>Sun, 22 Nov 2026 09:09:23 +0000</pubDate>
 <description>The ECST and Star Awards Ceremony is the annual celebration of excellence in Sustainable Tourism within Europe's Protected Areas. Brussels ...</description>
+</item>
+<item>
+<title>AI and Overtourism Dominate Brussels Tourism Conference</title>
+<link>https://brusselsmorning.com/ai-overtourism-europe/107712/</link>
+<guid isPermaLink="false">https://brusselsmorning.com/ai-overtourism-europe/107712/</guid>
+<pubDate>Mon, 14 Dec 2026 15:43:01 +0000</pubDate>
+<description>That was one message from Carla Portalanza (Manager, Experience Economy | Travel &amp; Tourism Community Lead), who was among several guest speakers at a ...</description>
 </item>
 <item>
 <title>How Europe can spread tourism beyond its busiest destinations in 2027 - Travel Tomorrow</title>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://wttc.org/news/wttc-welcomes-eu-sustainable-tourism-strategy-and-calls-for-stronger-public-private-collaboration-to-deliver-its-ambitions/</guid>
 <pubDate>Tue, 10 Nov 2026 13:35:38 +0000</pubDate>
 <description>Brussels, Belgium, 10 November 2026 – The World Travel &amp; Tourism Council (WTTC) has welcomed the European Commission's first EU Sustainable Tourism ...</description>
-</item>
-<item>
-<title>Sustainable tourism: Europe aims to change the model - Travolution</title>
-<link>https://www.travolution.com/en/mobility/sustainable-tourism-europe-aims-to-change-the-model</link>
-<guid isPermaLink="false">https://www.travolution.com/en/mobility/sustainable-tourism-europe-aims-to-change-the-model</guid>
-<pubDate>Mon, 09 Nov 2026 13:07:17 +0000</pubDate>
-<description>Brussels is betting on support for SMEs, better management of tourist flows and a twin digital and green transition, underpinned by an action ...</description>
 </item>
 </channel>
 </rss>
