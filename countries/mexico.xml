@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/mexico.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Mexico. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Mon, 14 Dec 2026 21:09:40 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 09:06:47 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>Does Tourism Belong Here? Launching The Routledge Handbook on Regenerative ...</title>
@@ -51,6 +51,13 @@
 <description>Discover Mexico's 2026-2030 Sustainable Tourism Policy and its impact on green travel across all 32 states. Read the full guide here!</description>
 </item>
 <item>
+<title>Communities in Mexico tackle climate change - Manila Standard</title>
+<link>https://manilastandard.net/environmental-and-sustainability/314830703/communities-in-mexico-tackle-climate-change.html</link>
+<guid isPermaLink="false">https://manilastandard.net/environmental-and-sustainability/314830703/communities-in-mexico-tackle-climate-change.html</guid>
+<pubDate>Mon, 14 Dec 2026 21:03:30 +0000</pubDate>
+<description>Revitalizing the local economy by creating opportunities for community-based tourism ... Promoting climate change adaptation, disaster risk reduction ...</description>
+</item>
+<item>
 <title>Mexico's community tourism guide puts local experiences in the national spotlight</title>
 <link>https://www.londondaily.news/mexicos-community-tourism-guide-puts-local-experiences-in-the-national-spotlight/</link>
 <guid isPermaLink="false">https://www.londondaily.news/mexicos-community-tourism-guide-puts-local-experiences-in-the-national-spotlight/</guid>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://mexiconewsdaily.com/travel/problem-with-tourism-mexico-chiapas-change/</guid>
 <pubDate>Wed, 09 Dec 2026 14:09:10 +0000</pubDate>
 <description>Environmentally and economically sustainable tourism. On an environmental level, Peralta de Legarreta believes in an approach called "regenerative ...</description>
-</item>
-<item>
-<title>Oaxaca city has Mexico's first Inventory of Intangible Cultural - UNESCO</title>
-<link>https://www.unesco.org/en/articles/oaxaca-city-has-mexicos-first-inventory-intangible-cultural-heritage-linked-urban-planning-and</link>
-<guid isPermaLink="false">https://www.unesco.org/en/articles/oaxaca-city-has-mexicos-first-inventory-intangible-cultural-heritage-linked-urban-planning-and</guid>
-<pubDate>Fri, 20 Nov 2026 23:23:20 +0000</pubDate>
-<description>It is the first of its kind in Mexico linked to urban planning and sustainable tourism, built by the communities that bear the city's living heritage, ...</description>
 </item>
 </channel>
 </rss>
