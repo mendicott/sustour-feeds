@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/vietnam.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Vietnam. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Tue, 15 Dec 2026 21:09:29 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 09:07:58 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>Da Nang approves the plan for developing ecotourism in Cu Lao Cham until 2030.</title>
@@ -51,6 +51,13 @@
 <description>Heritage conservation. Sustainable destination management. India's ... Tags: circular tourism, green tourism, Regenerative tourism, sustainable travel, ...</description>
 </item>
 <item>
+<title>Where Vietnam lost its last rhino, tourism offers a new path to conservation - Mongabay</title>
+<link>https://news.mongabay.com/2026/12/where-vietnam-lost-its-last-rhino-tourism-offers-a-new-path-to-conservation/</link>
+<guid isPermaLink="false">https://news.mongabay.com/2026/12/where-vietnam-lost-its-last-rhino-tourism-offers-a-new-path-to-conservation/</guid>
+<pubDate>Wed, 16 Dec 2026 06:38:51 +0000</pubDate>
+<description>A new conservation-through-tourism initiative in Vietnam's Cát Tiên National Park aims to replicate a model that helped reduce illegal hunting and ...</description>
+</item>
+<item>
 <title>Tourists come to Northwest Vietnam not to find 'custom-designed' services.</title>
 <link>https://www.vietnam.vn/en/du-khach-den-tay-bac-khong-phai-de-tim-dich-vu-thiet-ke-rieng</link>
 <guid isPermaLink="false">https://www.vietnam.vn/en/du-khach-den-tay-bac-khong-phai-de-tim-dich-vu-thiet-ke-rieng</guid>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.vietnam.vn/en/lam-moi-du-lich-da-nang-tu-chieu-sau-ban-dia</guid>
 <pubDate>Tue, 15 Dec 2026 03:35:54 +0000</pubDate>
 <description>From exploiting the value of heritage, traditional crafts, and local culture to developing ecotourism, community-based tourism ... community tourism ...</description>
-</item>
-<item>
-<title>What makes green tourism products fragmented and lacking in coordination? - Vietnam.vn</title>
-<link>https://www.vietnam.vn/en/dieu-gi-khien-san-pham-du-lich-xanh-manh-mun-thieu-lien-ket</link>
-<guid isPermaLink="false">https://www.vietnam.vn/en/dieu-gi-khien-san-pham-du-lich-xanh-manh-mun-thieu-lien-ket</guid>
-<pubDate>Tue, 15 Dec 2026 01:08:30 +0000</pubDate>
-<description>TPO - The demand for green transformation investment in the tourism industry is rapidly increasing, but most small and medium-sized enterprises ...</description>
 </item>
 </channel>
 </rss>
