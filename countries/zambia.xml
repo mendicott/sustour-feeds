@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/zambia.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Zambia. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Wed, 16 Dec 2026 09:07:58 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 21:09:00 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>KAZA launches regenerative tourism initiative - Informanté</title>
@@ -58,6 +58,13 @@
 <description>Its renewal provides institutional continuity for future ecological, tourism and livelihood programmes. ... I want to receive travel news and trade ...</description>
 </item>
 <item>
+<title>The Resurrection of Zambia's Lower Zambezi National Park - ACCESS Newswire</title>
+<link>https://www.accessnewswire.com/newsroom/en/travel/the-resurrection-of-zambias-lower-zambezi-national-park-1554448</link>
+<guid isPermaLink="false">https://www.accessnewswire.com/newsroom/en/travel/the-resurrection-of-zambias-lower-zambezi-national-park-1554448</guid>
+<pubDate>Wed, 16 Dec 2026 14:26:07 +0000</pubDate>
+<description>A feature on Conservation Lower Zambezi's decades-long anti-poaching and community programme, which has helped restore Zambia's Lower Zambezi ...</description>
+</item>
+<item>
 <title>Pre-Validation Workshop on the Draft COMESA Sustainable Tourism Development ...</title>
 <link>https://www.uneca.org/pre-validation-workshop-draft-comesa-sustainable-tourism-development-framework-and-regional-tourism</link>
 <guid isPermaLink="false">https://www.uneca.org/pre-validation-workshop-draft-comesa-sustainable-tourism-development-framework-and-regional-tourism</guid>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://trendsnafrica.com/zambia-malaysia-explore-stronger-cooperation-in-community-based-tourism-to-boost-rural-development/?amp=1</guid>
 <pubDate>Wed, 18 Nov 2026 13:05:37 +0000</pubDate>
 <description>Partnership seeks to promote community participation, create jobs and expand economic opportunities through sustainable tourism and conservation.</description>
-</item>
-<item>
-<title>Zambia, Malaysia Explore Stronger Cooperation In Community-Based Tourism To Boost ...</title>
-<link>https://trendsnafrica.com/zambia-malaysia-explore-stronger-cooperation-in-community-based-tourism-to-boost-rural-development/</link>
-<guid isPermaLink="false">https://trendsnafrica.com/zambia-malaysia-explore-stronger-cooperation-in-community-based-tourism-to-boost-rural-development/</guid>
-<pubDate>Wed, 18 Nov 2026 13:05:35 +0000</pubDate>
-<description>Zambia and Malaysia are exploring opportunities to deepen bilateral cooperation in community-based tourism, with a shared focus on rural development, ...</description>
 </item>
 </channel>
 </rss>

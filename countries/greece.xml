@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/greece.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Greece. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Wed, 16 Dec 2026 09:07:58 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 21:09:00 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>10 European Destinations Being Overrun by Tourists - Yahoo Travel</title>
@@ -58,6 +58,13 @@
 <description>The regenerative travel revolution is moving beyond traditional tourism and creating a new era where journeys deliver lasting benefits. Spain, ...</description>
 </item>
 <item>
+<title>Greek islands at their limits: What the data reveal about the capacity of 60 destinations</title>
+<link>https://www.dimokratiki.gr/en/16-12-2026/ellinika-nisia-sta-oria-tous-ti-apokalyptoun-ta-stichia-gia-tis-antoches-60-proorismon/</link>
+<guid isPermaLink="false">https://www.dimokratiki.gr/en/16-12-2026/ellinika-nisia-sta-oria-tous-ti-apokalyptoun-ta-stichia-gia-tis-antoches-60-proorismon/</guid>
+<pubDate>Wed, 16 Dec 2026 18:27:55 +0000</pubDate>
+<description>Balancing tourism development ... Santorini is a striking example, with its carrying-capacity index standing at 4 times the prescribed limit.</description>
+</item>
+<item>
 <title>Greece Presents Sustainable Tourism Priorities at European Parliament - GTP Headlines</title>
 <link>https://news.gtp.gr/2026/12/11/greece-presents-sustainable-tourism-priorities-at-european-parliament/</link>
 <guid isPermaLink="false">https://news.gtp.gr/2026/12/11/greece-presents-sustainable-tourism-priorities-at-european-parliament/</guid>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://money-tourism.gr/en/gnto-scandinavia-sustainable-greek-tourism-takes-centre-stage-in-helsinki/</guid>
 <pubDate>Wed, 09 Dec 2026 19:16:43 +0000</pubDate>
 <description>Greece showcases sustainable tourism initiatives at a B2B travel industry event in Helsinki. – Paros, Syros, Kimolos and Alonissos highlight ...</description>
-</item>
-<item>
-<title>OECD Director: Greece Can Lead EU Tourism Strategy Implementation - GTP Headlines</title>
-<link>https://news.gtp.gr/2026/12/08/oecd-director-greece-can-lead-eu-tourism-strategy-implementation/</link>
-<guid isPermaLink="false">https://news.gtp.gr/2026/12/08/oecd-director-greece-can-lead-eu-tourism-strategy-implementation/</guid>
-<pubDate>Wed, 09 Dec 2026 13:53:54 +0000</pubDate>
-<description>OECD Director Lamia Kamal-Chaoui highlighting Greece's potential to lead the implementation of the EU Sustainable Tourism Strategy during the ...</description>
 </item>
 </channel>
 </rss>
