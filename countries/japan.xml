@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/japan.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Japan. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Thu, 17 Dec 2026 09:06:07 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 21:10:25 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>Japan Aligns With Greece And More Countries In Overtourism Fight On ... - Travel And Tour World</title>
@@ -28,6 +28,13 @@
 <guid isPermaLink="false">https://www.travelandtourworld.com/news/article/jy3zhx4mk27j/</guid>
 <pubDate>Wed, 22 Jul 2026 13:49:14 +0000</pubDate>
 <description>Costa Rica leads global sustainable tourism in 2026 through nature conservation, eco taxes, and green grid power, surpassing Germany, France, ...</description>
+</item>
+<item>
+<title>Kyoto Wants Tourists Off Buses, But Will 80% Higher Fares Work? - One Mile at a Time</title>
+<link>https://onemileatatime.com/news/kyoto-tourist-tax-bus/</link>
+<guid isPermaLink="false">https://onemileatatime.com/news/kyoto-tourist-tax-bus/</guid>
+<pubDate>Thu, 17 Dec 2026 16:17:19 +0000</pubDate>
+<description>Overtourism is an issue plaguing some of the world's on-trend destinations, such as Japan. In some cities, like Kyoto, it's becoming unbearable ...</description>
 </item>
 <item>
 <title>Laos Hosts ASEAN-Japan Seminar to Promote Sustainable Biodiversity Tourism</title>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.asahi.com/ajw/articles/17118378</guid>
 <pubDate>Wed, 09 Dec 2026 15:53:29 +0000</pubDate>
 <description>According to the city, this will be the first time in Japan that dual pricing has been introduced for public transportation to alleviate overtourism.</description>
-</item>
-<item>
-<title>Kyoto wheels out two-tier bus fares amid overtourism | NHK WORLD-JAPAN News</title>
-<link>https://www3.nhk.or.jp/nhkworld/news/video/20261209163831468/</link>
-<guid isPermaLink="false">https://www3.nhk.or.jp/nhkworld/news/video/20261209163831468/</guid>
-<pubDate>Wed, 09 Dec 2026 08:31:12 +0000</pubDate>
-<description>Kyoto City is planning a two-tier fare system for municipal buses amid serious overtourism. Non-residents will pay 360 yen versus 200 yen for ...</description>
 </item>
 </channel>
 </rss>

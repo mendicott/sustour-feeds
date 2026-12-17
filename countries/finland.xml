@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/finland.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Finland. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Thu, 17 Dec 2026 09:06:07 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 21:10:25 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>Helsinki tops GDS-Index for third year amid record scores across the board - micebook.</title>
@@ -21,6 +21,13 @@
 <guid isPermaLink="false">https://www.hel.fi/en/business-and-work/helsinki-friend</guid>
 <pubDate>Tue, 15 Sep 2026 19:25:07 +0000</pubDate>
 <description>It falls under the concept of regenerative tourism: the kind of tourism that strengthens communities, fosters cross-cultural understanding and has a ...</description>
+</item>
+<item>
+<title>Tourists Chasing Santa and Northern Lights Push One City to Its Limit - Bloomberg</title>
+<link>https://www.bloomberg.com/news/features/2026-12-17/lapland-tourism-boom-is-causing-problems-in-santa-s-village</link>
+<guid isPermaLink="false">https://www.bloomberg.com/news/features/2026-12-17/lapland-tourism-boom-is-causing-problems-in-santa-s-village</guid>
+<pubDate>Thu, 17 Dec 2026 16:08:51 +0000</pubDate>
+<description>Finland has seen visitor numbers to its Arctic Circle boom. But some locals worry the rapid expansion of Christmas business will ruin Lapland's ...</description>
 </item>
 <item>
 <title>GNTO Scandinavia: Sustainable Greek Tourism Takes Centre Stage in Helsinki</title>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.travelandtourworld.com/news/article/8bfdiyjqeqlo/</guid>
 <pubDate>Mon, 12 Oct 2026 07:12:53 +0000</pubDate>
 <description>This is facilitated by Visit Finland's Sustainable Travel Finland programme, which already exists, while the local authorities of Rovaniemi have ...</description>
-</item>
-<item>
-<title>Victoria ranked as best small city globally for sustainable tourism</title>
-<link>https://victoriabuzz.com/2026/10/victoria-ranked-as-best-small-city-globally-for-sustainable-tourism/</link>
-<guid isPermaLink="false">https://victoriabuzz.com/2026/10/victoria-ranked-as-best-small-city-globally-for-sustainable-tourism/</guid>
-<pubDate>Tue, 06 Oct 2026 08:13:30 +0000</pubDate>
-<description>The cities to top the list were Helsinki, Finland in first ... Part of this strategy includes the annual IMPACT Sustainability Travel &amp; Tourism ...</description>
 </item>
 </channel>
 </rss>

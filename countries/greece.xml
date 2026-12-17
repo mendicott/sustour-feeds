@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/greece.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Greece. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Thu, 17 Dec 2026 09:06:07 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 21:10:25 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>10 European Destinations Being Overrun by Tourists - Yahoo Travel</title>
@@ -58,6 +58,13 @@
 <description>The regenerative travel revolution is moving beyond traditional tourism and creating a new era where journeys deliver lasting benefits. Spain, ...</description>
 </item>
 <item>
+<title>Greek Left Alliance – Meetings with organisations in Rhodes - Δημοκρατική της Ρόδου</title>
+<link>https://www.dimokratiki.gr/en/17-12-2026/elliniki-aristeri-sybarataxi-synantisis-me-foris-tis-rodou/</link>
+<guid isPermaLink="false">https://www.dimokratiki.gr/en/17-12-2026/elliniki-aristeri-sybarataxi-synantisis-me-foris-tis-rodou/</guid>
+<pubDate>Thu, 17 Dec 2026 07:32:29 +0000</pubDate>
+<description>The discussions highlighted the effects of overtourism and the need for carrying-capacity studies, so that tourism development takes account of ...</description>
+</item>
+<item>
 <title>Greek islands at their limits: What the data reveal about the capacity of 60 destinations</title>
 <link>https://www.dimokratiki.gr/en/16-12-2026/ellinika-nisia-sta-oria-tous-ti-apokalyptoun-ta-stichia-gia-tis-antoches-60-proorismon/</link>
 <guid isPermaLink="false">https://www.dimokratiki.gr/en/16-12-2026/ellinika-nisia-sta-oria-tous-ti-apokalyptoun-ta-stichia-gia-tis-antoches-60-proorismon/</guid>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://news.gtp.gr/2026/12/11/greece-presents-sustainable-tourism-priorities-at-european-parliament/</guid>
 <pubDate>Fri, 11 Dec 2026 18:48:54 +0000</pubDate>
 <description>Greece presents its sustainable tourism priorities at the European Parliament, highlighting their alignment with the EU tourism strategy.</description>
-</item>
-<item>
-<title>GNTO Scandinavia: Sustainable Greek Tourism Takes Centre Stage in Helsinki</title>
-<link>https://money-tourism.gr/en/gnto-scandinavia-sustainable-greek-tourism-takes-centre-stage-in-helsinki/</link>
-<guid isPermaLink="false">https://money-tourism.gr/en/gnto-scandinavia-sustainable-greek-tourism-takes-centre-stage-in-helsinki/</guid>
-<pubDate>Wed, 09 Dec 2026 19:16:43 +0000</pubDate>
-<description>Greece showcases sustainable tourism initiatives at a B2B travel industry event in Helsinki. – Paros, Syros, Kimolos and Alonissos highlight ...</description>
 </item>
 </channel>
 </rss>
