@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/kenya.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Kenya. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Wed, 16 Dec 2026 21:09:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 09:06:07 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>Kenya launches 10-year plan to restore Ndaragwa Forest and drive sustainable tourism</title>
@@ -35,6 +35,13 @@
 <guid isPermaLink="false">https://www.travelandtourworld.com/news/article/l6bhxg5hdh35/</guid>
 <pubDate>Sat, 15 Aug 2026 20:11:17 +0000</pubDate>
 <description>Discover how Canada, Australia, Kenya, and Guatemala lead Indigenous-led eco-tourism models protecting ancestral lands, biodiversity, and culture.</description>
+</item>
+<item>
+<title>Kenya safari at Sarara: Wildlife encounters and a community-run elephant sanctuary</title>
+<link>https://www.youtube.com/watch?v=ID9j9QO_k80</link>
+<guid isPermaLink="false">https://www.youtube.com/watch?v=ID9j9QO_k80</guid>
+<pubDate>Thu, 17 Dec 2026 05:38:15 +0000</pubDate>
+<description>Sarara's eco-lodges in northern Kenya offer close encounters with wildlife and connections with the Indigenous Samburu community.</description>
 </item>
 <item>
 <title>I've found a way to leave a lighter footprint in the land of The Lion King - HELLO! Magazine</title>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://capitalfm.africa/how-northern-kenya-is-building-a-circular-economy-through-sustainable-tourism/</guid>
 <pubDate>Sat, 24 Oct 2026 18:13:21 +0000</pubDate>
 <description>At Reteti Elephant Sanctuary, milk purchased from local households helps raise rescued elephants, while tourism revenue supports conservation and ...</description>
-</item>
-<item>
-<title>Govt. of Kenya, and TNC Unveil Community Conservation Initiative</title>
-<link>https://www.nature.org/en-us/newsroom/thamani-asili-pfp-kenya/</link>
-<guid isPermaLink="false">https://www.nature.org/en-us/newsroom/thamani-asili-pfp-kenya/</guid>
-<pubDate>Wed, 21 Oct 2026 18:53:50 +0000</pubDate>
-<description>Enduring Earth partners with governments, communities, Indigenous peoples, and funders to accelerate conservation and sustainable development ...</description>
 </item>
 </channel>
 </rss>
