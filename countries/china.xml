@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/china.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for China. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Thu, 17 Dec 2026 21:10:25 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 09:06:50 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>Visitors urge Hong Kong to ease restrictions as Sai Kung trail registration begins</title>
@@ -21,6 +21,13 @@
 <guid isPermaLink="false">https://hongkongfp.com/2026/08/24/trial-booking-system-for-sai-kung-geopark-trail-launches-in-bid-to-curb-overtourism/</guid>
 <pubDate>Mon, 24 Aug 2026 11:23:32 +0000</pubDate>
 <description>Overcrowding. Hong Kong's popular nature spots have been grappling with overtourism, especially during peak travel seasons for mainland Chinese ...</description>
+</item>
+<item>
+<title>Letters | Ecotourism should be Hong Kong's next destination | South China Morning Post</title>
+<link>https://www.scmp.com/opinion/letters/article/3378456/ecotourism-should-be-hong-kongs-next-destination</link>
+<guid isPermaLink="false">https://www.scmp.com/opinion/letters/article/3378456/ecotourism-should-be-hong-kongs-next-destination</guid>
+<pubDate>Fri, 18 Dec 2026 03:32:30 +0000</pubDate>
+<description>The north-eastern waters of our Unesco Global Geopark deserve the same attention. In September, I was part of a Legislative Council group that visited ...</description>
 </item>
 <item>
 <title>The Nusa Dua Becomes the First Destination in Indonesia to Earn GSTC Sustainable ...</title>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.travelandtourworld.com/news/article/pqksbjipvj7t/</guid>
 <pubDate>Thu, 24 Sep 2026 04:36:08 +0000</pubDate>
 <description>The city's focus on ecological tourism reflects a growing global demand for sustainable travel experiences. Travellers are increasingly interested ...</description>
-</item>
-<item>
-<title>Geotourism gains ground as travelers seek more than scenery - Xinhua</title>
-<link>https://english.news.cn/20260919/2ec3ab5918354f7c8eeb5324eb96938c/c.html</link>
-<guid isPermaLink="false">https://english.news.cn/20260919/2ec3ab5918354f7c8eeb5324eb96938c/c.html</guid>
-<pubDate>Sat, 19 Sep 2026 04:22:54 +0000</pubDate>
-<description>LANZHOU, Sept. 19 (Xinhua) -- At the Zhangye Colorful Danxia Scenic Spot in northwest China, middle school student Xu Yan held up an English ...</description>
 </item>
 </channel>
 </rss>

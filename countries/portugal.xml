@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/portugal.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Portugal. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Thu, 17 Dec 2026 21:10:25 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 09:06:50 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>Portugal archipelago renews sustainable tourism certification</title>
@@ -28,6 +28,13 @@
 <guid isPermaLink="false">https://www.travelandtourworld.com/news/article/lah8spefggvv/</guid>
 <pubDate>Mon, 06 Jul 2026 07:57:09 +0000</pubDate>
 <description>Calanques visitor caps return in France for 2026, limiting access to Mediterranean beaches to curb overtourism and protect fragile ecosystems.</description>
+</item>
+<item>
+<title>Portugal changes tourism strategy, favoring value over volume - TravelMole</title>
+<link>https://travelmole.com/news/portugal-changes-tourism-strategy</link>
+<guid isPermaLink="false">https://travelmole.com/news/portugal-changes-tourism-strategy</guid>
+<pubDate>Fri, 18 Dec 2026 01:58:53 +0000</pubDate>
+<description>The country wants to enter the top 10 of the World Economic Forum's Travel &amp; Tourism Development Index by 2035, up from its current 11th position.</description>
 </item>
 <item>
 <title>How the soul of Lisbon is dying due to real estate speculation and the housing crisis</title>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.traveldailynews.com/statistics-trends/tourism-sustainability-southern-europe/</guid>
 <pubDate>Mon, 23 Nov 2026 06:27:31 +0000</pubDate>
 <description>These include visitor spending, carbon footprint, lodging density, traveller perception and destination imbalances. All four countries achieve similar ...</description>
-</item>
-<item>
-<title>Portugal ranks among most tourism resistant destination</title>
-<link>https://www.theportugalnews.com/news/2026-11-21/portugal-ranks-among-most-tourism-resistant-destination/1038025</link>
-<guid isPermaLink="false">https://www.theportugalnews.com/news/2026-11-21/portugal-ranks-among-most-tourism-resistant-destination/1038025</guid>
-<pubDate>Sat, 21 Nov 2026 20:55:32 +0000</pubDate>
-<description>The country that topped the ranking for anti-tourism sentiment reported a 3.4 percent increase in tourist arrivals during the first four months of ...</description>
 </item>
 </channel>
 </rss>
