@@ -6,8 +6,15 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/ireland.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Ireland. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Fri, 18 Dec 2026 09:06:50 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 21:09:25 +0000</lastBuildDate>
 <language>en</language>
+<item>
+<title>Podcast: Filmmaker Gar O'Rourke on 'Siege of Paradise' - Film Ireland</title>
+<link>https://www.filmireland.net/podcast-filmmaker-gar-orourke-on-siege-of-paradise/</link>
+<guid isPermaLink="false">https://www.filmireland.net/podcast-filmmaker-gar-orourke-on-siege-of-paradise/</guid>
+<pubDate>Fri, 18 Dec 2026 14:57:25 +0000</pubDate>
+<description>Gar O'Rourke chats about the making of his timely documentary and the human stories behind overtourism in Italy's picture-perfect Cinque Terre.</description>
+</item>
 <item>
 <title>How European Cities Are Making Tourism Work Better for Local Residents</title>
 <link>https://ftnnews.com/travel-news/other-news/how-european-cities-are-making-tourism-work-better-for-local-residents/</link>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.fermanaghomagh.com/article/cuilcagh-lakelands-unesco-global-geopark-launches-25th-anniversary-celebrations/</guid>
 <pubDate>Thu, 29 Oct 2026 16:27:52 +0000</pubDate>
 <description>Through strong working relationships with the Geological Survey of Ireland, the Geological Survey of Northern Ireland, tourism agencies ...</description>
-</item>
-<item>
-<title>County Clare retains international sustainable tourism certification</title>
-<link>https://www.clarecoco.ie/council/newsroom/news/2026/county-clare-retains-international-sustainable-tourism-certification</link>
-<guid isPermaLink="false">https://www.clarecoco.ie/council/newsroom/news/2026/county-clare-retains-international-sustainable-tourism-certification</guid>
-<pubDate>Mon, 12 Oct 2026 15:01:08 +0000</pubDate>
-<description>Clare was the first, and remains the only, certified sustainable destination in Ireland and the UK. Its certification is validated by the Global ...</description>
 </item>
 </channel>
 </rss>
