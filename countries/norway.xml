@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/norway.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Norway. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Fri, 18 Dec 2026 21:09:25 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 09:06:14 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>Why Norway's Lofoten Islands Are Implementing a Vital Tourist Tax This Season</title>
@@ -21,6 +21,13 @@
 <guid isPermaLink="false">https://www.travelandtourworld.com/news/article/c8je5vgmci49/</guid>
 <pubDate>Sat, 05 Sep 2026 08:46:57 +0000</pubDate>
 <description>Netherlands And Norway Join Global Movement Against Tourism Pressure. Other European destinations are also strengthening overtourism policies.</description>
+</item>
+<item>
+<title>Norway gives ports power to impose cruise tax - TravelMole</title>
+<link>https://travelmole.com/news/norway-impose-cruise-tax/</link>
+<guid isPermaLink="false">https://travelmole.com/news/norway-impose-cruise-tax/</guid>
+<pubDate>Sat, 19 Dec 2026 04:41:04 +0000</pubDate>
+<description>Norway will allow municipalities experiencing heavy tourism pressure to charge cruise passengers a daily levy of NOK 50 (approximately $5.00), ...</description>
 </item>
 <item>
 <title>Norway approves cruise pax tax - Travel News</title>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.independent.co.uk/bulletin/news/norway-cruise-new-tourist-tax-b3098840.html</guid>
 <pubDate>Tue, 08 Dec 2026 14:23:54 +0000</pubDate>
 <description>Local councils must submit plans demonstrating how the revenue will fund tourism-related infrastructure before approval, with Oslo currently being the ...</description>
-</item>
-<item>
-<title>Norway Cruise Fee Set at 50 Kroner Per Passenger From 2027 - Deep Arrival</title>
-<link>https://deeparrival.com/news/norway-cruise-fee-50-kroner-january-1-2027/</link>
-<guid isPermaLink="false">https://deeparrival.com/news/norway-cruise-fee-50-kroner-january-1-2027/</guid>
-<pubDate>Mon, 07 Dec 2026 16:01:40 +0000</pubDate>
-<description>It limits the fee to municipalities with particularly heavy pressure from tourism ... Travel with children, Budget the fee for every passenger; Cruise ...</description>
 </item>
 </channel>
 </rss>
