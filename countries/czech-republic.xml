@@ -6,8 +6,15 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/czech-republic.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Czech Republic. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Sat, 19 Dec 2026 21:07:36 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 09:06:34 +0000</lastBuildDate>
 <language>en</language>
+<item>
+<title>Has Prague Christmas tourism gone too far? - Expats.cz</title>
+<link>https://www.expats.cz/czech-news/article/has-prague-christmas-tourism-gone-too-far</link>
+<guid isPermaLink="false">https://www.expats.cz/czech-news/article/has-prague-christmas-tourism-gone-too-far</guid>
+<pubDate>Sun, 20 Dec 2026 08:14:02 +0000</pubDate>
+<description>Overcrowding concerns are leaving some residents, and even tourists themselves, with a bitter taste.</description>
+</item>
 <item>
 <title>Overtourism in Prague: Locals Are Avoiding the Old Town - Bluewin</title>
 <link>https://www.bluewin.ch/en/lifestyle/back-home-after-25-years-she-barely-recognizes-much-of-it-li.3708428</link>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.expats.cz/czech-news/article/prague-cancels-advent-lamplighter-appearances-on-charles-bridge-sets-january-dates</guid>
 <pubDate>Sat, 21 Nov 2026 05:48:07 +0000</pubDate>
 <description>Travel · Business &amp; Money · Language. Prague ... Prague City Tourism had subsequently requested a move outside the busiest winter tourism period.</description>
-</item>
-<item>
-<title>Scotland's Rare Atlantic Rainforest Wins Nearly £6 Million Lottery Grant - Around Prague</title>
-<link>https://aroundprague.cz/en/news/science/scotland-s-rare-atlantic-rainforest-wins-nearly-6-million-lottery-grant</link>
-<guid isPermaLink="false">https://aroundprague.cz/en/news/science/scotland-s-rare-atlantic-rainforest-wins-nearly-6-million-lottery-grant</guid>
-<pubDate>Wed, 11 Nov 2026 14:58:56 +0000</pubDate>
-<description>Our Rainforest Futures is an Alliance for Scotland's Rainforest project ... Physicists Find a Math Fix for Time-Travel Paradoxes, With a Catch.</description>
 </item>
 </channel>
 </rss>

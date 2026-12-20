@@ -7,6 +7,13 @@
   "language": "en",
   "items": [
     {
+      "id": "https://www.expats.cz/czech-news/article/has-prague-christmas-tourism-gone-too-far",
+      "url": "https://www.expats.cz/czech-news/article/has-prague-christmas-tourism-gone-too-far",
+      "title": "Has Prague Christmas tourism gone too far? - Expats.cz",
+      "content_text": "Overcrowding concerns are leaving some residents, and even tourists themselves, with a bitter taste.",
+      "date_published": "2026-12-20T08:14:02+00:00"
+    },
+    {
       "id": "https://www.bluewin.ch/en/lifestyle/back-home-after-25-years-she-barely-recognizes-much-of-it-li.3708428",
       "url": "https://www.bluewin.ch/en/lifestyle/back-home-after-25-years-she-barely-recognizes-much-of-it-li.3708428",
       "title": "Overtourism in Prague: Locals Are Avoiding the Old Town - Bluewin",
@@ -68,13 +75,6 @@
       "title": "Prague cancels Advent lamplighter appearances on Charles Bridge, sets January dates",
       "content_text": "Travel · Business & Money · Language. Prague ... Prague City Tourism had subsequently requested a move outside the busiest winter tourism period.",
       "date_published": "2026-11-21T05:48:07+00:00"
-    },
-    {
-      "id": "https://aroundprague.cz/en/news/science/scotland-s-rare-atlantic-rainforest-wins-nearly-6-million-lottery-grant",
-      "url": "https://aroundprague.cz/en/news/science/scotland-s-rare-atlantic-rainforest-wins-nearly-6-million-lottery-grant",
-      "title": "Scotland's Rare Atlantic Rainforest Wins Nearly £6 Million Lottery Grant - Around Prague",
-      "content_text": "Our Rainforest Futures is an Alliance for Scotland's Rainforest project ... Physicists Find a Math Fix for Time-Travel Paradoxes, With a Catch.",
-      "date_published": "2026-11-11T14:58:56+00:00"
     }
   ]
 }
