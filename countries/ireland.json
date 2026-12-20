@@ -7,6 +7,13 @@
   "language": "en",
   "items": [
     {
+      "id": "https://www.bta.bg/en/news/economy/1240831?download=1",
+      "url": "https://www.bta.bg/en/news/economy/1240831?download=1",
+      "title": "BTA :: Bulgaria Already Working on Two Priorities of EU's New Sustainable Tourism Strategy",
+      "content_text": "This transpired at a meeting of EU tourism ministers in Mullingar, Ireland, attended by Bulgarian Tourism Minister Ilin Dimitrov, the press centre of ...",
+      "date_published": "2026-12-20T14:43:33+00:00"
+    },
+    {
       "id": "https://www.filmireland.net/podcast-filmmaker-gar-orourke-on-siege-of-paradise/",
       "url": "https://www.filmireland.net/podcast-filmmaker-gar-orourke-on-siege-of-paradise/",
       "title": "Podcast: Filmmaker Gar O'Rourke on 'Siege of Paradise' - Film Ireland",
@@ -68,13 +75,6 @@
       "title": "€650000 Royal Canal Greenway Animation project enhances visitor experience across the Midlands",
       "content_text": "Regenerative tourism project developed by Waterways Ireland and Fáilte Ireland through the EU Just Transition Fund.",
       "date_published": "2026-11-02T18:17:25+00:00"
-    },
-    {
-      "id": "https://www.fermanaghomagh.com/article/cuilcagh-lakelands-unesco-global-geopark-launches-25th-anniversary-celebrations/",
-      "url": "https://www.fermanaghomagh.com/article/cuilcagh-lakelands-unesco-global-geopark-launches-25th-anniversary-celebrations/",
-      "title": "Cuilcagh Lakelands UNESCO Global Geopark launches 25th anniversary celebrations",
-      "content_text": "Through strong working relationships with the Geological Survey of Ireland, the Geological Survey of Northern Ireland, tourism agencies ...",
-      "date_published": "2026-10-29T16:27:52+00:00"
     }
   ]
 }
