@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/greece.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Greece. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Mon, 21 Dec 2026 09:06:48 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 21:09:41 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>10 European Destinations Being Overrun by Tourists - Yahoo Travel</title>
@@ -35,6 +35,13 @@
 <guid isPermaLink="false">https://www.travelandtourworld.com/news/article/ux7f5fthw6bb/</guid>
 <pubDate>Thu, 23 Jul 2026 04:57:39 +0000</pubDate>
 <description>The regenerative travel revolution is moving beyond traditional tourism and creating a new era where journeys deliver lasting benefits. Spain, ...</description>
+</item>
+<item>
+<title>Greece Establishes New UNESCO Chair for Sustainable Tourism - Greek City Times</title>
+<link>https://greekcitytimes.com/2026/12/22/greece-establishes-new-unesco-chair-for-sustainable-tourism/</link>
+<guid isPermaLink="false">https://greekcitytimes.com/2026/12/22/greece-establishes-new-unesco-chair-for-sustainable-tourism/</guid>
+<pubDate>Mon, 21 Dec 2026 20:51:58 +0000</pubDate>
+<description>Cultural heritage and sustainable tourism in Central Macedonia. Central ... travel between places and pass from one generation to another. The ...</description>
 </item>
 <item>
 <title>Greek Left Alliance – Meetings with organisations in Rhodes - Δημοκρατική της Ρόδου</title>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://news.gtp.gr/2026/12/08/oecd-director-greece-can-lead-eu-tourism-strategy-implementation/</guid>
 <pubDate>Wed, 09 Dec 2026 13:53:54 +0000</pubDate>
 <description>OECD Director Lamia Kamal-Chaoui highlighting Greece's potential to lead the implementation of the EU Sustainable Tourism Strategy during the ...</description>
-</item>
-<item>
-<title>EU and UN Tourism strengthen cooperation on sustainable tourism - Travel Tomorrow</title>
-<link>https://traveltomorrow.com/eu-and-un-tourism-strengthen-cooperation-on-sustainable-tourism/</link>
-<guid isPermaLink="false">https://traveltomorrow.com/eu-and-un-tourism-strengthen-cooperation-on-sustainable-tourism/</guid>
-<pubDate>Wed, 09 Dec 2026 12:59:42 +0000</pubDate>
-<description>... Tourism of Greece @olgakef, Deputy Minister of Tourism of Cyprus Kostas Koumis, Members of the European Parliament @vozemberg, @ElenaKountoura and ...</description>
 </item>
 </channel>
 </rss>

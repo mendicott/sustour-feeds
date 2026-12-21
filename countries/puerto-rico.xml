@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/puerto-rico.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Puerto Rico. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Mon, 21 Dec 2026 09:06:48 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 21:09:41 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>What would happen if Puerto Rico looked more towards the Antilles? - EL PAÍS English</title>
@@ -51,6 +51,13 @@
 <description>Examples from Australia, Puerto Rico and the Scottish Borders showed how farm tours and experiences are becoming a serious tool for advocacy, ...</description>
 </item>
 <item>
+<title>In Puerto Rico's dry southwest, a $2 billion resort plan fuels a fight over water | CNN</title>
+<link>https://www.cnn.com/2026/12/21/americas/puerto-rico-esencia-boqueron-intl-latam</link>
+<guid isPermaLink="false">https://www.cnn.com/2026/12/21/americas/puerto-rico-esencia-boqueron-intl-latam</guid>
+<pubDate>Mon, 21 Dec 2026 12:02:35 +0000</pubDate>
+<description>She remembers playing on that land as a child in Puerto Rico's southwestern corner. But with the arrival of developers promising one of the largest ...</description>
+</item>
+<item>
 <title>Regenerative Blue Economy: Why Marina Networks Matter | World Economic Forum</title>
 <link>https://www.weforum.org/stories/sustainable-development/regenerative-blue-economy-marina-networks-missing-link</link>
 <guid isPermaLink="false">https://www.weforum.org/stories/sustainable-development/regenerative-blue-economy-marina-networks-missing-link</guid>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.travelandtourworld.com/news/article/7fwfkxbytq5l/</guid>
 <pubDate>Tue, 06 Oct 2026 06:00:07 +0000</pubDate>
 <description>July was also San Juan's second-hottest July on record, increasing evaporation as rainfall and reservoir recharge weakened. Advertisement.</description>
-</item>
-<item>
-<title>El Yunque rainforest hosts birdwatching on 14 October</title>
-<link>https://www.ad-hoc-news.de/unterhaltung/reisen/el-yunque-rainforest-hosts-birdwatching-on-14-october/70223062</link>
-<guid isPermaLink="false">https://www.ad-hoc-news.de/unterhaltung/reisen/el-yunque-rainforest-hosts-birdwatching-on-14-october/70223062</guid>
-<pubDate>Sun, 04 Oct 2026 04:46:54 +0000</pubDate>
-<description>The event gives the Puerto Rico rainforest a firm travel date in October. Its listing describes an interpretive outing focused on bird observation, ...</description>
 </item>
 </channel>
 </rss>
