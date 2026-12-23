@@ -6,8 +6,15 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/puerto-rico.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Puerto Rico. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Tue, 22 Dec 2026 21:08:37 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 09:10:31 +0000</lastBuildDate>
 <language>en</language>
+<item>
+<title>In Puerto Rico's dry southwest, a $2 billion resort plan fuels a fight over water - NewsBreak</title>
+<link>https://www.newsbreak.com/apple-valley-news-now-1590299/5082636440124-in-puerto-rico-s-dry-southwest-a-2-billion-resort-plan-fuels-a-fight-over-water</link>
+<guid isPermaLink="false">https://www.newsbreak.com/apple-valley-news-now-1590299/5082636440124-in-puerto-rico-s-dry-southwest-a-2-billion-resort-plan-fuels-a-fight-over-water</guid>
+<pubDate>Tue, 22 Dec 2026 12:03:56 +0000</pubDate>
+<description>Cabo Rojo, Puerto Rico (CNN) — Standing on a dock by the sleepy seaside community of Boquerón, Sirena Montalvo points across the bay to a hilly ...</description>
+</item>
 <item>
 <title>What would happen if Puerto Rico looked more towards the Antilles? - EL PAÍS English</title>
 <link>https://english.elpais.com/usa/2026-11-16/what-would-happen-if-puerto-rico-looked-more-towards-the-antilles.html</link>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://timesofindia.indiatimes.com/science/nature/puerto-ricos-caribbean-reef-project-aims-to-restore-five-acres-using-124000-coral-fragments-9600-sea-urchins-and-600-crabs/articleshow/135364065.cms</guid>
 <pubDate>Sat, 31 Oct 2026 16:41:55 +0000</pubDate>
 <description>ISER Caribe plans to produce coral reef guidebooks and publications and hold workshops and trainings. ... TravelAstrologyDeorhiTOI Young Leaders ...</description>
-</item>
-<item>
-<title>Puerto Rico Joins Greece And More In Battling Water Shortages As Tourism Hubs Race To ...</title>
-<link>https://www.travelandtourworld.com/news/article/7fwfkxbytq5l/</link>
-<guid isPermaLink="false">https://www.travelandtourworld.com/news/article/7fwfkxbytq5l/</guid>
-<pubDate>Tue, 06 Oct 2026 06:00:07 +0000</pubDate>
-<description>July was also San Juan's second-hottest July on record, increasing evaporation as rainfall and reservoir recharge weakened. Advertisement.</description>
 </item>
 </channel>
 </rss>

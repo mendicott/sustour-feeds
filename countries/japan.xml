@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/japan.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Japan. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Tue, 22 Dec 2026 21:08:37 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 09:10:31 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>Japan Aligns With Greece And More Countries In Overtourism Fight On ... - Travel And Tour World</title>
@@ -28,6 +28,13 @@
 <guid isPermaLink="false">https://www.travelandtourworld.com/news/article/jy3zhx4mk27j/</guid>
 <pubDate>Wed, 22 Jul 2026 13:49:14 +0000</pubDate>
 <description>Costa Rica leads global sustainable tourism in 2026 through nature conservation, eco taxes, and green grid power, surpassing Germany, France, ...</description>
+</item>
+<item>
+<title>Kyoto to introduce dual-pricing bus fares to cope with overtourism | Stripes Japan</title>
+<link>https://japan.stripes.com/travel/kyoto-bus-fares-overtourism.html</link>
+<guid isPermaLink="false">https://japan.stripes.com/travel/kyoto-bus-fares-overtourism.html</guid>
+<pubDate>Wed, 23 Dec 2026 00:15:55 +0000</pubDate>
+<description>To mitigate the challenges of overtourism, the city council recently passed an amendment to introduce a dual-pricing system for city bus fares, aiming ...</description>
 </item>
 <item>
 <title>Lao News Agency</title>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.forbes.com/sites/alexledsom/2026/12/10/overtourism-pushes-kyoto-to-charge-visitors-more-for-public-transport/</guid>
 <pubDate>Thu, 10 Dec 2026 19:19:53 +0000</pubDate>
 <description>Tourists in Kyoto will pay 80% more than residents to ride city buses. See how overtourism led Japan's first city to adopt dual pricing on public ...</description>
-</item>
-<item>
-<title>Japanese city becomes first to approve controversial measures to charge tourists more than locals</title>
-<link>https://www.the-independent.com/travel/asia/japan/japan-kyoto-city-approve-bus-fare-tourists-pay-more-b3099399.html</link>
-<guid isPermaLink="false">https://www.the-independent.com/travel/asia/japan/japan-kyoto-city-approve-bus-fare-tourists-pay-more-b3099399.html</guid>
-<pubDate>Wed, 09 Dec 2026 15:55:53 +0000</pubDate>
-<description>... overtourism. Kyoto's city assembly voted on Tuesday to introduce separate bus fares for residents and non-residents, making it the first city in ...</description>
 </item>
 </channel>
 </rss>

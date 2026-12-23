@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/thailand.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Thailand. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Tue, 22 Dec 2026 21:08:37 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 09:10:31 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>The Thai beach ruined by tourist crowds that's coming back to life - i Newspaper</title>
@@ -35,6 +35,13 @@
 <guid isPermaLink="false">https://www.travelandtourworld.com/news/article/s1zg1s0ip47d/</guid>
 <pubDate>Mon, 27 Jul 2026 16:31:11 +0000</pubDate>
 <description>New Zealand's sustainable tourism approach includes stronger visitor awareness campaigns, conservation funding and responsible travel expectations.</description>
+</item>
+<item>
+<title>Thailand awards 44 tourism operators and destinations for sustainability efforts</title>
+<link>https://www.pattayamail.com/thailandnews/thailand-awards-44-tourism-operators-and-destinations-for-sustainability-efforts-575716</link>
+<guid isPermaLink="false">https://www.pattayamail.com/thailandnews/thailand-awards-44-tourism-operators-and-destinations-for-sustainability-efforts-575716</guid>
+<pubDate>Tue, 22 Dec 2026 22:32:08 +0000</pubDate>
+<description>... responsible tourism. BANGKOK, Thailand – The Department of Tourism has awarded Good Travel Certification to 44 destinations, communities, hotels ...</description>
 </item>
 <item>
 <title>Marine protection bears fruit - Bangkok Post</title>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://iucn.org/story/202612/thailands-bohin-turn-years-conservation-locally-managed-marine-area</guid>
 <pubDate>Fri, 11 Dec 2026 15:06:20 +0000</pubDate>
 <description>Bohin Sub-district in southern Thailand is home to important marine and coastal ecosystems, including seagrass beds, mangrove forests and productive ...</description>
-</item>
-<item>
-<title>Beyond Hospitality: Regenerative Tourism Begins with Listening - Travel Daily Media</title>
-<link>https://www.traveldailymedia.com/beyond-hospitality-regenerative-tourism-begins-with-listening/</link>
-<guid isPermaLink="false">https://www.traveldailymedia.com/beyond-hospitality-regenerative-tourism-begins-with-listening/</guid>
-<pubDate>Thu, 03 Dec 2026 14:12:52 +0000</pubDate>
-<description>Drawing on examples from Cambodia, Thailand and Laos, van Ogtrop demonstrated how hospitality businesses can leverage their existing resources, ...</description>
 </item>
 </channel>
 </rss>
