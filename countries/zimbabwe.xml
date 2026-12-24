@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/zimbabwe.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Zimbabwe. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Wed, 23 Dec 2026 21:10:03 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 09:07:44 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>KAZA launches regenerative tourism initiative - Informanté</title>
@@ -44,6 +44,13 @@
 <description>... Botswana, Namibia, Zambia and Zimbabwe - across a shared landscape of ... © 2026 Copyright ATTA® - The African Travel and Tourism Association.</description>
 </item>
 <item>
+<title>Dereck Joubert - Co-founder and CEO, Great Plains Conservation | YesPress</title>
+<link>https://yespress.io/dereck-joubert</link>
+<guid isPermaLink="false">https://yespress.io/dereck-joubert</guid>
+<pubDate>Wed, 23 Dec 2026 17:23:09 +0000</pubDate>
+<description>Their enterprise operates safari camps in Botswana, Kenya and Zimbabwe and uses tourism revenue to support protected areas and conservation ...</description>
+</item>
+<item>
 <title>Zimbabwe seeks GEF-9 funding to boost sustainable tourism, biodiversity</title>
 <link>https://newsday.co.zw/article/zimbabwe-seeks-gef-9-funding-to-boost-sustainable-tourism-biodiversity</link>
 <guid isPermaLink="false">https://newsday.co.zw/article/zimbabwe-seeks-gef-9-funding-to-boost-sustainable-tourism-biodiversity</guid>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://newsday.co.zw/article/zimbabwe-bids-to-host-2027-un-tourism-africa-flagship-event</guid>
 <pubDate>Thu, 26 Nov 2026 12:57:37 +0000</pubDate>
 <description>ZIMBABWE has put in a bid to host the Africa regional flagship event for the International Year of Sustainable and Resilient Tourism (IYSRT) 2027.</description>
-</item>
-<item>
-<title>Zimbabwe And Nine More African Countries Target Sustainable Tourism With Bold Plans</title>
-<link>https://www.travelandtourworld.com/news/article/y7tm2bd2cwxz/</link>
-<guid isPermaLink="false">https://www.travelandtourworld.com/news/article/y7tm2bd2cwxz/</guid>
-<pubDate>Thu, 19 Nov 2026 09:33:34 +0000</pubDate>
-<description>Rwanda remains a global benchmark for low-volume, high-value conservation tourism, reinforcing its premium positioning through regional marketing and ...</description>
 </item>
 </channel>
 </rss>
