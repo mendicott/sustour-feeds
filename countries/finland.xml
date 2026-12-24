@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/finland.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Finland. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Thu, 24 Dec 2026 09:07:44 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 21:08:09 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>Helsinki tops GDS-Index for third year amid record scores across the board - micebook.</title>
@@ -21,6 +21,13 @@
 <guid isPermaLink="false">https://www.hel.fi/en/business-and-work/helsinki-friend</guid>
 <pubDate>Tue, 15 Sep 2026 19:25:07 +0000</pubDate>
 <description>It falls under the concept of regenerative tourism: the kind of tourism that strengthens communities, fosters cross-cultural understanding and has a ...</description>
+</item>
+<item>
+<title>Tourists chasing Santa and Northern Lights push Finnish city to its limit - SMH</title>
+<link>https://www.smh.com.au/traveller/travel-news/tourists-chasing-santa-and-northern-lights-push-finnish-city-to-its-limit-20261225-p61nyu.html</link>
+<guid isPermaLink="false">https://www.smh.com.au/traveller/travel-news/tourists-chasing-santa-and-northern-lights-push-finnish-city-to-its-limit-20261225-p61nyu.html</guid>
+<pubDate>Thu, 24 Dec 2026 18:39:33 +0000</pubDate>
+<description>Tourism has exploded in Rovaniemi thanks to its reputation as the home of Santa Claus. But not everyone's happy with the influx of visitors.</description>
 </item>
 <item>
 <title>Tourists Chasing Santa and Northern Lights Push One City to Its Limit - Bloomberg</title>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.travelandtourworld.com/news/article/ov0heqmm4eo0/</guid>
 <pubDate>Wed, 21 Oct 2026 17:22:21 +0000</pubDate>
 <description>Discover how Slovenia, Finland, Estonia, Norway and Croatia are reshaping sustainable tourism in Europe with greener travel alternatives in 2026.</description>
-</item>
-<item>
-<title>Lapland Confronts Winter Tourism Pressures With a Stronger Sustainability Push</title>
-<link>https://www.travelandtourworld.com/news/article/8bfdiyjqeqlo/</link>
-<guid isPermaLink="false">https://www.travelandtourworld.com/news/article/8bfdiyjqeqlo/</guid>
-<pubDate>Mon, 12 Oct 2026 07:12:53 +0000</pubDate>
-<description>This is facilitated by Visit Finland's Sustainable Travel Finland programme, which already exists, while the local authorities of Rovaniemi have ...</description>
 </item>
 </channel>
 </rss>

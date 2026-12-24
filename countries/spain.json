@@ -7,13 +7,6 @@
   "language": "en",
   "items": [
     {
-      "id": "https://www.dailymail.com/travel/article-16147561/Spain-holiday-overtourism-protests-Mallorca.html",
-      "url": "https://www.dailymail.com/travel/article-16147561/Spain-holiday-overtourism-protests-Mallorca.html",
-      "title": "'We don't want any more tourists!' Thousands march through Spain's holiday hotspots ... - Daily Mail",
-      "content_text": "They raised concerns that the proposals would bring in more tourists to areas that are already battling overtourism. There were reportedly no ...",
-      "date_published": "2026-09-21T12:00:08+00:00"
-    },
-    {
       "id": "https://www.travelandtourworld.com/news/article/ux7f5fthw6bb/",
       "url": "https://www.travelandtourworld.com/news/article/ux7f5fthw6bb/",
       "title": "Spain, Portugal, Greece, Croatia and Slovenia Dominate Europe's Future Tourism Race as ...",
@@ -75,6 +68,13 @@
       "title": "UNESCO Global Geoparks in Spain: 5 Unique Places - Moeve",
       "content_text": "Discover 5 UNESCO Global Geoparks in Spain, their geological heritage and how they promote sustainable rural tourism and nature conservation.",
       "date_published": "2026-12-02T16:41:34+00:00"
+    },
+    {
+      "id": "https://www.fvw.de/international/travel-news/mass-tourism-critic-quits-politics-what-her-exit-means-for-mallorca-tourism-266486",
+      "url": "https://www.fvw.de/international/travel-news/mass-tourism-critic-quits-politics-what-her-exit-means-for-mallorca-tourism-266486",
+      "title": "Mass tourism critic quits politics: What her exit means for Mallorca tourism - fvw",
+      "content_text": "Mass tourism critic Irene Montero is quitting institutional politics after Podemos failed to win a seat in Spain's parliament.",
+      "date_published": "2026-12-01T10:41:31+00:00"
     }
   ]
 }

@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/vietnam.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Vietnam. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Thu, 24 Dec 2026 09:07:44 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 21:08:09 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>Da Nang approves the plan for developing ecotourism in Cu Lao Cham until 2030.</title>
@@ -51,6 +51,13 @@
 <description>Heritage conservation. Sustainable destination management. India's ... Tags: circular tourism, green tourism, Regenerative tourism, sustainable travel, ...</description>
 </item>
 <item>
+<title>Promoting the development of green tourism linked to sustainable livelihoods. - Vietnam.vn</title>
+<link>https://www.vietnam.vn/en/day-manh-phat-trien-du-lich-xanh-gan-voi-sinh-ke-ben-vung</link>
+<guid isPermaLink="false">https://www.vietnam.vn/en/day-manh-phat-trien-du-lich-xanh-gan-voi-sinh-ke-ben-vung</guid>
+<pubDate>Thu, 24 Dec 2026 11:22:03 +0000</pubDate>
+<description>Dubbed the "Ha Long Bay in the mountains" thanks to the picturesque landscape of Hoa Binh Lake and the rich cultural heritage of the Muong ethnic ...</description>
+</item>
+<item>
 <title>Ninh Binh - a global model for the conservation of world heritage sites. - Vietnam.vn</title>
 <link>https://www.vietnam.vn/en/ninh-binh-mo-hinh-mau-muc-toan-cau-ve-bao-ton-di-san-the-gioi</link>
 <guid isPermaLink="false">https://www.vietnam.vn/en/ninh-binh-mo-hinh-mau-muc-toan-cau-ve-bao-ton-di-san-the-gioi</guid>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.vietnam.vn/en/khao-sat-cac-mo-hinh-du-lich-cong-dong-cua-cac-dan-toc-thieu-so-tai-ta-lai</guid>
 <pubDate>Wed, 23 Dec 2026 11:06:28 +0000</pubDate>
 <description>... Eco Lodge). Photo: B. Nguyen. These community-based tourism models also organize many exciting experiential activities such as: kayaking on the ...</description>
-</item>
-<item>
-<title>Dien Bien province enhances tourism skills for ethnic minority communities. - Vietnam.vn</title>
-<link>https://www.vietnam.vn/en/dien-bien-nang-cao-ky-nang-lam-du-lich-cho-dong-bao-dan-toc-thieu-so</link>
-<guid isPermaLink="false">https://www.vietnam.vn/en/dien-bien-nang-cao-ky-nang-lam-du-lich-cho-dong-bao-dan-toc-thieu-so</guid>
-<pubDate>Mon, 21 Dec 2026 15:41:05 +0000</pubDate>
-<description>Dien Bien province is stepping up training in skills, disseminating knowledge, and sharing experiences in developing community-based tourism for ...</description>
 </item>
 </channel>
 </rss>

@@ -6,15 +6,8 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/spain.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Spain. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Thu, 24 Dec 2026 09:07:44 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 21:08:09 +0000</lastBuildDate>
 <language>en</language>
-<item>
-<title>'We don't want any more tourists!' Thousands march through Spain's holiday hotspots ... - Daily Mail</title>
-<link>https://www.dailymail.com/travel/article-16147561/Spain-holiday-overtourism-protests-Mallorca.html</link>
-<guid isPermaLink="false">https://www.dailymail.com/travel/article-16147561/Spain-holiday-overtourism-protests-Mallorca.html</guid>
-<pubDate>Mon, 21 Sep 2026 12:00:08 +0000</pubDate>
-<description>They raised concerns that the proposals would bring in more tourists to areas that are already battling overtourism. There were reportedly no ...</description>
-</item>
 <item>
 <title>Spain, Portugal, Greece, Croatia and Slovenia Dominate Europe's Future Tourism Race as ...</title>
 <link>https://www.travelandtourworld.com/news/article/ux7f5fthw6bb/</link>
@@ -77,6 +70,13 @@
 <guid isPermaLink="false">https://www.moeveglobal.com/en/planet-energy/environment/unesco-global-geoparks-spain</guid>
 <pubDate>Wed, 02 Dec 2026 16:41:34 +0000</pubDate>
 <description>Discover 5 UNESCO Global Geoparks in Spain, their geological heritage and how they promote sustainable rural tourism and nature conservation.</description>
+</item>
+<item>
+<title>Mass tourism critic quits politics: What her exit means for Mallorca tourism - fvw</title>
+<link>https://www.fvw.de/international/travel-news/mass-tourism-critic-quits-politics-what-her-exit-means-for-mallorca-tourism-266486</link>
+<guid isPermaLink="false">https://www.fvw.de/international/travel-news/mass-tourism-critic-quits-politics-what-her-exit-means-for-mallorca-tourism-266486</guid>
+<pubDate>Tue, 01 Dec 2026 10:41:31 +0000</pubDate>
+<description>Mass tourism critic Irene Montero is quitting institutional politics after Podemos failed to win a seat in Spain's parliament.</description>
 </item>
 </channel>
 </rss>
