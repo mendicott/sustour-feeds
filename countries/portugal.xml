@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/portugal.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Portugal. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Thu, 24 Dec 2026 21:08:09 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 09:07:35 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>Portugal archipelago renews sustainable tourism certification</title>
@@ -28,6 +28,13 @@
 <guid isPermaLink="false">https://www.travelandtourworld.com/news/article/lah8spefggvv/</guid>
 <pubDate>Mon, 06 Jul 2026 07:57:09 +0000</pubDate>
 <description>Calanques visitor caps return in France for 2026, limiting access to Mediterranean beaches to curb overtourism and protect fragile ecosystems.</description>
+</item>
+<item>
+<title>Discover the one-of-a-kind cork forests of Portugal - NewsBytes</title>
+<link>https://www.newsbytesapp.com/news/lifestyle/portugal-s-cork-forests-a-must-visit-destination/story</link>
+<guid isPermaLink="false">https://www.newsbytesapp.com/news/lifestyle/portugal-s-cork-forests-a-must-visit-destination/story</guid>
+<pubDate>Thu, 24 Dec 2026 21:41:29 +0000</pubDate>
+<description>Eco-tourism in Portugal's cork forests offers guided tours that educate visitors about sustainable practices and conservation efforts. Tourists can ...</description>
 </item>
 <item>
 <title>Portugal Creates a New Atlantic Marine Reserve - Daily Nautica</title>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.theportugalnews.com/news/2026-11-24/tourism-needs-more-value-not-just-more-tourists/1107195</guid>
 <pubDate>Tue, 24 Nov 2026 01:16:31 +0000</pubDate>
 <description>... cultural heritage, nature tourism and inland experiences. This ... In News, Travel, Tourism - 17 Nov 2026. Turismo de Portugal awards €5.9 ...</description>
-</item>
-<item>
-<title>Portugal to host conference on the future of sustainable tourism</title>
-<link>https://www.theportugalnews.com/news/2026-11-23/portugal-to-host-conference-on-the-future-of-sustainable-tourism/1093753</link>
-<guid isPermaLink="false">https://www.theportugalnews.com/news/2026-11-23/portugal-to-host-conference-on-the-future-of-sustainable-tourism/1093753</guid>
-<pubDate>Mon, 23 Nov 2026 08:15:58 +0000</pubDate>
-<description>One is the ORVE all-in-one platform, developed by CITUR Leiria and presented by Biosphere Portugal, while the other is a platform developed by A2Z ...</description>
 </item>
 </channel>
 </rss>
