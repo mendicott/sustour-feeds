@@ -7,6 +7,13 @@
   "language": "en",
   "items": [
     {
+      "id": "https://www.youtube.com/watch?v=qkfzJ-QQk8A",
+      "url": "https://www.youtube.com/watch?v=qkfzJ-QQk8A",
+      "title": "Uganda's Sustainable Tourism Initiatives: Protecting Wildlife Through Eco-Friendly Travel - YouTube",
+      "content_text": "Uganda is embracing a greener future with new sustainable tourism initiatives designed to strengthen wildlife conservation and attract ...",
+      "date_published": "2026-12-26T05:10:12+00:00"
+    },
+    {
       "id": "https://www.awf.org/news/ugandas-2026-conservation-journey-how-kidepo-anchors-awfs-vision-people-nature-and-growth",
       "url": "https://www.awf.org/news/ugandas-2026-conservation-journey-how-kidepo-anchors-awfs-vision-people-nature-and-growth",
       "title": "Uganda's 2026 Conservation Journey: How Kidepo Anchors AWF's Vision for People ...",
@@ -68,13 +75,6 @@
       "title": "Nkuringo Safaris Introduces the 8 day Uganda Great Ape Journey Combining Gorilla and ...",
       "content_text": "immersive journeys centered on conservation, community engagement, and meaningful travel experiences. We help guests approach these encounters ...",
       "date_published": "2026-11-19T06:01:47+00:00"
-    },
-    {
-      "id": "https://www.saturdayeveningpost.com/2026/11/guardians-of-the-wild/",
-      "url": "https://www.saturdayeveningpost.com/2026/11/guardians-of-the-wild/",
-      "title": "Guardians of the Wild | The Saturday Evening Post",
-      "content_text": "In Uganda, tourism is pulling an endangered species back from the brink — and turning former poachers into conservationists.",
-      "date_published": "2026-11-17T16:07:06+00:00"
     }
   ]
 }
