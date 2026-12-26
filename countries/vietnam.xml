@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/vietnam.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Vietnam. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Sat, 26 Dec 2026 09:06:30 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 21:07:25 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>Da Nang approves the plan for developing ecotourism in Cu Lao Cham until 2030.</title>
@@ -51,6 +51,13 @@
 <description>Heritage conservation. Sustainable destination management. India's ... Tags: circular tourism, green tourism, Regenerative tourism, sustainable travel, ...</description>
 </item>
 <item>
+<title>Quang Tri tourism overcomes seasonality. - Vietnam.vn</title>
+<link>https://www.vietnam.vn/en/du-lich-quang-tri-khac-phuc-tinh-mua-vu</link>
+<guid isPermaLink="false">https://www.vietnam.vn/en/du-lich-quang-tri-khac-phuc-tinh-mua-vu</guid>
+<pubDate>Sat, 26 Dec 2026 10:37:12 +0000</pubDate>
+<description>... peace tourism. Connecting these destinations with the Phong Nha - Ke Bang National Park World Natural Heritage Site and ecotourism and community ...</description>
+</item>
+<item>
 <title>Vietnam approves 87000-hectare marine park in Bai Tu Long Bay - VietNamNet</title>
 <link>https://vietnamnet.vn/en/quang-ninh-approves-marine-park-of-more-than-87-000ha-in-bai-tu-long-bay-2588401.html</link>
 <guid isPermaLink="false">https://vietnamnet.vn/en/quang-ninh-approves-marine-park-of-more-than-87-000ha-in-bai-tu-long-bay-2588401.html</guid>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.vietnam.vn/en/day-manh-phat-trien-du-lich-xanh-gan-voi-sinh-ke-ben-vung</guid>
 <pubDate>Thu, 24 Dec 2026 11:22:03 +0000</pubDate>
 <description>Dubbed the "Ha Long Bay in the mountains" thanks to the picturesque landscape of Hoa Binh Lake and the rich cultural heritage of the Muong ethnic ...</description>
-</item>
-<item>
-<title>Ninh Binh - a global model for the conservation of world heritage sites. - Vietnam.vn</title>
-<link>https://www.vietnam.vn/en/ninh-binh-mo-hinh-mau-muc-toan-cau-ve-bao-ton-di-san-the-gioi</link>
-<guid isPermaLink="false">https://www.vietnam.vn/en/ninh-binh-mo-hinh-mau-muc-toan-cau-ve-bao-ton-di-san-the-gioi</guid>
-<pubDate>Thu, 24 Dec 2026 03:14:07 +0000</pubDate>
-<description>... heritage conservation . This experience opens up opportunities for ... tourism while respecting nature." Over time, this solution has proven ...</description>
 </item>
 </channel>
 </rss>
