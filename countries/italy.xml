@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/italy.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Italy. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Sat, 26 Dec 2026 21:07:25 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 09:06:22 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>These popular tourist destinations are battling overtourism – here's where to go instead</title>
@@ -21,6 +21,13 @@
 <guid isPermaLink="false">https://www.travelandtourworld.com/news/article/lah8spefggvv/</guid>
 <pubDate>Mon, 06 Jul 2026 07:57:09 +0000</pubDate>
 <description>Calanques visitor caps return in France for 2026, limiting access to Mediterranean beaches to curb overtourism and protect fragile ecosystems.</description>
+</item>
+<item>
+<title>Tourists face steep surcharge in Italy amid crackdown on overtourism - New York Post</title>
+<link>https://nypost.com/2026/12/26/lifestyle/tourists-face-steep-surcharge-in-italy-amid-crackdown-on-overtourism/</link>
+<guid isPermaLink="false">https://nypost.com/2026/12/26/lifestyle/tourists-face-steep-surcharge-in-italy-amid-crackdown-on-overtourism/</guid>
+<pubDate>Sun, 27 Dec 2026 00:28:19 +0000</pubDate>
+<description>Venice, Italy, will expand its day-tripper entry fee to 72 days across six months in 2027 to combat overtourism and offset municipal costs.</description>
 </item>
 <item>
 <title>Tourists face steep price surge in major city as it cracks down on overcrowding - Fox News</title>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.dublininquirer.com/luke-new-documentary-explores-life-in-a-place-taken-over-by-tourism/</guid>
 <pubDate>Wed, 09 Dec 2026 01:43:26 +0000</pubDate>
 <description>Although, in director Gar O'Rourke's "The Siege of Paradise", it's not Dublin – but Italy's Cinque Terre.</description>
-</item>
-<item>
-<title>Naples' Rione Sanità Competes for Global Sustainable Tourism Award - Il Mattino</title>
-<link>https://www.ilmattino.it/AMP/en/naples_rione_sanita_competes_for_global_sustainable_tourism_award-9933825.html</link>
-<guid isPermaLink="false">https://www.ilmattino.it/AMP/en/naples_rione_sanita_competes_for_global_sustainable_tourism_award-9933825.html</guid>
-<pubDate>Sun, 06 Dec 2026 00:29:41 +0000</pubDate>
-<description>... heritage conservation, employment, and resident involvement. Together with the Neapolitan organization, the only Italian finalist, the jury ...</description>
 </item>
 </channel>
 </rss>
