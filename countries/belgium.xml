@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/belgium.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Belgium. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Tue, 29 Dec 2026 09:10:25 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 21:07:09 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>European Charter for Sustainable Tourism &amp; Star Awards Ceremony 2026 - cor.europa.eu</title>
@@ -14,6 +14,13 @@
 <guid isPermaLink="false">https://www.cor.europa.eu/ga/node/26226</guid>
 <pubDate>Sun, 22 Nov 2026 09:09:23 +0000</pubDate>
 <description>The ECST and Star Awards Ceremony is the annual celebration of excellence in Sustainable Tourism within Europe's Protected Areas. Brussels ...</description>
+</item>
+<item>
+<title>Mass tourism squeezes Europe's small historic cities hardest - Brussels Signal</title>
+<link>https://brusselssignal.eu/2026/12/mass-tourism-squeezes-europes-small-historic-cities-hardest/</link>
+<guid isPermaLink="false">https://brusselssignal.eu/2026/12/mass-tourism-squeezes-europes-small-historic-cities-hardest/</guid>
+<pubDate>Tue, 29 Dec 2026 10:28:46 +0000</pubDate>
+<description>Dubrovnik, Venice and Bruges are among the places under heavy strain, according to a study of 200 destinations commissioned by a travel company.</description>
 </item>
 <item>
 <title>Applications Open for Sustainable Tourism Product Accelerator in Uganda - fundsforNGOs</title>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://www.democrata.es/en/economy/brussels-integrates-greenways-into-its-mobility-and-sustainable-tourism-plan/</guid>
 <pubDate>Wed, 18 Nov 2026 18:03:01 +0000</pubDate>
 <description>The European Commission strengthens the role of greenways in mobility and sustainable tourism, key for territorial cohesion and the ecological ...</description>
-</item>
-<item>
-<title>WTTC Welcomes EU Sustainable Tourism Strategy and Calls for Stronger Public-Private ...</title>
-<link>https://www.hospitalitynet.org/news/4135411/wttc-welcomes-eu-sustainable-tourism-strategy-and-calls-for-stronger-public-private-collaboration-to-deliver-its-ambitions</link>
-<guid isPermaLink="false">https://www.hospitalitynet.org/news/4135411/wttc-welcomes-eu-sustainable-tourism-strategy-and-calls-for-stronger-public-private-collaboration-to-deliver-its-ambitions</guid>
-<pubDate>Wed, 11 Nov 2026 12:40:05 +0000</pubDate>
-<description>Brussels, Belgium – The World Travel &amp; Tourism Council (WTTC) has welcomed the European Commission's first EU Sustainable Tourism Strategy ...</description>
 </item>
 </channel>
 </rss>
