@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/vietnam.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Vietnam. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Thu, 31 Dec 2026 09:05:47 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 21:08:15 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>Da Nang approves the plan for developing ecotourism in Cu Lao Cham until 2030.</title>
@@ -35,13 +35,6 @@
 <guid isPermaLink="false">https://www.vietnam.vn/en/danh-thuc-tiem-nang-du-lich-sinh-thai-vuon-quoc-gia-song-thanh</guid>
 <pubDate>Mon, 12 Oct 2026 02:50:15 +0000</pubDate>
 <description>Tag: Community tourismbiodiversity conservationEcotourism#forestconservationindigenous cultureAncient teak forestSong Thanh National Parksustainable ...</description>
-</item>
-<item>
-<title>Thailand: The more popular tourism becomes, the more tired the people get. - Vietnam.vn</title>
-<link>https://www.vietnam.vn/en/thai-lan-du-lich-cang-noi-tieng-nguoi-dan-cang-met-moi</link>
-<guid isPermaLink="false">https://www.vietnam.vn/en/thai-lan-du-lich-cang-noi-tieng-nguoi-dan-cang-met-moi</guid>
-<pubDate>Sat, 12 Sep 2026 06:12:36 +0000</pubDate>
-<description>Reuters previously reported that at one point, around 4,000 tourists visited the bay daily, and nearly 80% of the coral reef area was affected by ...</description>
 </item>
 <item>
 <title>Vietnam Teams Up With New Zealand And More Countries In A Global Circular Tourism ...</title>
@@ -77,6 +70,13 @@
 <guid isPermaLink="false">https://www.vietnam.vn/en/da-nang-chon-hai-mui-dot-pha-de-hut-khach-du-lich</guid>
 <pubDate>Sun, 27 Dec 2026 04:48:43 +0000</pubDate>
 <description>... tourism activities must be within the environmental and ecological carrying capacity, consistent with functional zoning, planning, forest ...</description>
+</item>
+<item>
+<title>Aspiration for advancement stemming from the Co Ho identity. - Vietnam.vn</title>
+<link>https://www.vietnam.vn/en/khat-vong-vuon-len-tu-ban-sac-co-ho</link>
+<guid isPermaLink="false">https://www.vietnam.vn/en/khat-vong-vuon-len-tu-ban-sac-co-ho</guid>
+<pubDate>Sun, 27 Dec 2026 01:56:36 +0000</pubDate>
+<description>A coffee brand with authentic local flavors, a gong club focused on community tourism development, and a project to revive nearly 100 looms that ...</description>
 </item>
 </channel>
 </rss>
