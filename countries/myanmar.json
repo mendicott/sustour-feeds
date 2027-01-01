@@ -7,6 +7,13 @@
   "language": "en",
   "items": [
     {
+      "id": "https://www.myanmaritv.com/news/free-english-classes-support-community-tourism",
+      "url": "https://www.myanmaritv.com/news/free-english-classes-support-community-tourism",
+      "title": "Free English classes support community tourism | Myanmar International TV",
+      "content_text": "Recognized as an ASEAN community-based tourism destination, Sin Suối Hồ Village in Lai Châu province is attracting more international visitors.",
+      "date_published": "2027-01-01T03:45:56+00:00"
+    },
+    {
       "id": "https://www.gnlm.com.mm/shan-state-opens-18-community-based-tourism-villages/",
       "url": "https://www.gnlm.com.mm/shan-state-opens-18-community-based-tourism-villages/",
       "title": "Shan State opens 18 Community-Based Tourism villages - Global New Light Of Myanmar",
@@ -68,13 +75,6 @@
       "title": "Da Nang sets 219 criteria for green tourism accommodations - Tuoi tre news",
       "content_text": "... Sustainable Development in Vietnam (ST4SD) project, unveiled Da Nang ... 60 major Myanmar travel agents visit Da Nang to explore tourism opportunities.",
       "date_published": "2026-08-21T14:47:15+00:00"
-    },
-    {
-      "id": "https://www.myanmaritv.com/news/geological-conservation-myanmar-national-geopark-committee-meeting",
-      "url": "https://www.myanmaritv.com/news/geological-conservation-myanmar-national-geopark-committee-meeting",
-      "title": "Geological Conservation: Myanmar National Geopark Committee meeting",
-      "content_text": "The National Geopark Committee held its meeting at the Forest Department headquarters in Nay Pyi Taw on Thursday. Chairman of the Committee Union ...",
-      "date_published": "2026-08-21T03:47:38+00:00"
     }
   ]
 }
