@@ -6,7 +6,7 @@
 <link>https://mendicott.github.io/sustour-feeds</link>
 <atom:link href="https://mendicott.github.io/sustour-feeds/countries/greece.xml" rel="self" type="application/rss+xml" />
 <description>Top 10 most recent sustainable-tourism items for Greece. Aggregated from ~390 Google Alerts feeds, deduplicated and refreshed daily.</description>
-<lastBuildDate>Fri, 01 Jan 2027 21:07:08 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 09:05:26 +0000</lastBuildDate>
 <language>en</language>
 <item>
 <title>10 European Destinations Being Overrun by Tourists - Yahoo Travel</title>
@@ -35,6 +35,13 @@
 <guid isPermaLink="false">https://www.travelandtourworld.com/news/article/ux7f5fthw6bb/</guid>
 <pubDate>Thu, 23 Jul 2026 04:57:39 +0000</pubDate>
 <description>The regenerative travel revolution is moving beyond traditional tourism and creating a new era where journeys deliver lasting benefits. Spain, ...</description>
+</item>
+<item>
+<title>How Mass Tourism Ruined a Naturist Paradise | Kavourotrypes, Greece - YouTube</title>
+<link>https://www.youtube.com/watch?v=v9w92aPRGbg</link>
+<guid isPermaLink="false">https://www.youtube.com/watch?v=v9w92aPRGbg</guid>
+<pubDate>Sat, 02 Jan 2027 03:29:26 +0000</pubDate>
+<description>Kavourotrypes on Sithonia (Chalkidiki) used to be a wild, untouched piece of Greek paradise - a place where naturists felt completely at home ...</description>
 </item>
 <item>
 <title>Greece's New Tourism Observatories to Help Destinations Manage Tourism Growth</title>
@@ -70,13 +77,6 @@
 <guid isPermaLink="false">https://news.gtp.gr/2026/12/11/greece-presents-sustainable-tourism-priorities-at-european-parliament/</guid>
 <pubDate>Fri, 11 Dec 2026 18:48:54 +0000</pubDate>
 <description>Greece presents its sustainable tourism priorities at the European Parliament, highlighting their alignment with the EU tourism strategy.</description>
-</item>
-<item>
-<title>GNTO Scandinavia: Sustainable Greek Tourism Takes Centre Stage in Helsinki</title>
-<link>https://money-tourism.gr/en/gnto-scandinavia-sustainable-greek-tourism-takes-centre-stage-in-helsinki/</link>
-<guid isPermaLink="false">https://money-tourism.gr/en/gnto-scandinavia-sustainable-greek-tourism-takes-centre-stage-in-helsinki/</guid>
-<pubDate>Wed, 09 Dec 2026 19:16:43 +0000</pubDate>
-<description>Greece showcases sustainable tourism initiatives at a B2B travel industry event in Helsinki. – Paros, Syros, Kimolos and Alonissos highlight ...</description>
 </item>
 </channel>
 </rss>
